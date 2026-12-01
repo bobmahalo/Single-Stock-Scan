@@ -1,12 +1,12 @@
 # TBCH — Executive Investment Card
 ### Turtle Beach Corp (Nasdaq: TBCH) — *Communications Equipment, NEC*
 
-[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
+[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
-> **Generated:** `2026-12-01 14:42 UTC` | **CIK:** `0001493761` | **SIC:** `3669` | **Inc:** `NV` | **FYE:** `Dec 31`  
-> **Current Price:** `$16.73` | **Market Cap:** `$300.1M` | **Enterprise Value:** `$376.0M`  
-> **TTM Free Cash Flow Yield:** **`13.6%`**
+> **Generated:** `2026-12-01 21:44 UTC` | **CIK:** `0001493761` | **SIC:** `3669` | **Inc:** `NV` | **FYE:** `Dec 31`  
+> **Current Price:** `$17.96` | **Market Cap:** `$322.2M` | **Enterprise Value:** `$398.1M`  
+> **TTM Free Cash Flow Yield:** **`12.7%`**
 
 ---
 
@@ -18,9 +18,9 @@
 │                     VERDICT: CASH COW / DEEP VALUE PLAY                      │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ ASYMMETRIC PAYOFF PROFILE: 0.3x : 1.0 (Unfavorable Skew <1.0x)*              │
-│ • Downside to Tangible Book Floor:   -97.5% ($0.42 vs $16.73)*               │
-│ • Upside to Intrinsic Fair Value:    +25.0% ($20.91 Target 1)                │
-│ • Catalytic Convergence Target:      +50.0% ($25.09 Target 2)                │
+│ • Downside to Tangible Book Floor:   -97.7% ($0.42 vs $17.96)*               │
+│ • Upside to Intrinsic Fair Value:    +25.0% ($22.45 Target 1)                │
+│ • Catalytic Convergence Target:      +50.0% ($26.94 Target 2)                │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -44,8 +44,8 @@
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |
 | :--- | :---: | :--- | :--- |
-| **🛡️ Financial Health:** | <nobr>`[🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜]  5/10`</nobr> | • **Piotroski:** `7/9`<br>• **Altman Z:** `2.12` (GREY ZONE (1.81 - 2.99))<br>• **Beneish M:** `N/A` | • Piotroski ≥ 7<br>• Altman Z ≥ 3.0 (Safe Zone)<br>• Beneish M < -1.78 (Clean) |
-| **💎 Valuation Asymmetry:** | <nobr>`[🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜]  3/10`</nobr> | • **FCF Yield:** `13.6%`<br>• **Net Cash:** `$-4.23/sh` (-25.3% of price)<br>• **Graham NCAV:** `$-0.09/sh` | • FCF Yield ≥ 10.0%<br>• Net Cash > $0 (Ex-Debt)<br>• Price ≤ 0.67 × NCAV (Net-Net) |
+| **🛡️ Financial Health:** | <nobr>`[🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜]  5/10`</nobr> | • **Piotroski:** `7/9`<br>• **Altman Z:** `2.20` (GREY ZONE (1.81 - 2.99))<br>• **Beneish M:** `N/A` | • Piotroski ≥ 7<br>• Altman Z ≥ 3.0 (Safe Zone)<br>• Beneish M < -1.78 (Clean) |
+| **💎 Valuation Asymmetry:** | <nobr>`[🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜]  3/10`</nobr> | • **FCF Yield:** `12.7%`<br>• **Net Cash:** `$-4.23/sh` (-23.6% of price)<br>• **Graham NCAV:** `$-0.09/sh` | • FCF Yield ≥ 10.0%<br>• Net Cash > $0 (Ex-Debt)<br>• Price ≤ 0.67 × NCAV (Net-Net) |
 | **🏛️ Capital Discipline:** | <nobr>`[🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜]  5/10`</nobr> | • **1Y Shares:** `-7.1%` (Cannibal Buyback)<br>• **SBC % OCF:** `N/A`<br>• **Insiders:** `$-4.0M` | • Cannibal Buybacks ≤ 0.0% Dilution<br>• SBC ≤ 30.0% of OCF<br>• C-Suite Cluster Buying |
 
 <details markdown="1">
@@ -79,12 +79,12 @@
 
 | Balance Sheet Metric | Per-Share Value | % of Share Price | Forensic Margin of Safety |
 | :--- | ---: | ---: | :--- |
-| **Current Market Price** | **$16.73** | `100.0%` | Baseline entry quote |
-| **Net Cash Floor (Ex-Debt)** | **$-4.23/sh** | `-25.3%` | Net debt obligations exceed cash (`Cash $11.2M - Debt $87.0M = -$75.9M` across 17.9M sh) |
+| **Current Market Price** | **$17.96** | `100.0%` | Baseline entry quote |
+| **Net Cash Floor (Ex-Debt)** | **$-4.23/sh** | `-23.6%` | Net debt obligations exceed cash (`Cash $11.2M - Debt $87.0M = -$75.9M` across 17.9M sh) |
 | **Graham NCAV Floor** | **$-0.09/sh** | `-0.5%` | Negative net current asset value (`Curr. Assets $163.7M - Total Liab. $165.4M = -$1.7M`) |
-| **Tangible Book Value** | **$0.42/sh** | `2.5%` | Tangible physical assets cover 2.5% of price (`Total Tangible Equity: $7.4M`) |
-| **Zero-Growth DCF Floor** | **$21.72** | `129.8%` | Intrinsic value assuming zero future earnings growth |
-| **5-Year Price Corridor** | **$6.17 – $28.48** | `82th %-tile` | ⚠️ Late Cycle / Momentum Zone (Top Quintile) |
+| **Tangible Book Value** | **$0.42/sh** | `2.3%` | Tangible physical assets cover 2.3% of price (`Total Tangible Equity: $7.4M`) |
+| **Zero-Growth DCF Floor** | **$21.72** | `120.9%` | Intrinsic value assuming zero future earnings growth |
+| **5-Year Price Corridor** | **$6.17 – $28.48** | `90th %-tile` | ⚠️ Late Cycle / Momentum Zone (Top Quintile) |
 
 <details markdown="1">
 <summary>💡 <b>What is the "Downside Floor" & Margin of Safety?</b></summary>
@@ -108,9 +108,9 @@
 
 | Tranche | Order Type | Target Price | Allocation USD | Target Shares | Trigger Condition |
 | :---: | :---: | ---: | ---: | ---: | :--- |
-| **T1** | `MARKET` | **$16.73** | $1,166.55 (33.3%) | 69 | Stage 2 Forensic Triage Pass (Immediate Baseline Exposure) |
-| **T2** | `LIMIT` | **$15.03** | $1,166.55 (33.3%) | 77 | -10.2% Support Retest (Volatility-Adjusted (14-Period ATR 10.2%) Limit) |
-| **T3** | `LIMIT` | **$13.33** | $1,166.90 (33.3%) | 87 | -20.3% Capitulation Wick / Liquidity Flush (Volatility-Adjusted (14-Period ATR 10.2%) Deep Liquidity Limit) |
+| **T1** | `MARKET` | **$17.96** | $1,166.55 (33.3%) | 64 | Stage 2 Forensic Triage Pass (Immediate Baseline Exposure) |
+| **T2** | `LIMIT` | **$16.26** | $1,166.55 (33.3%) | 71 | -9.5% Support Retest (Volatility-Adjusted (14-Period ATR 9.5%) Limit) |
+| **T3** | `LIMIT` | **$14.56** | $1,166.90 (33.3%) | 80 | -18.9% Capitulation Wick / Liquidity Flush (Volatility-Adjusted (14-Period ATR 9.5%) Deep Liquidity Limit) |
 
 <details markdown="1">
 <summary>💡 <b>Why 3 Tranches? (How pros buy without getting chopped up)</b></summary>
@@ -130,10 +130,10 @@
 
 | Exit / Stop Parameter | Target Price & Upside | Deterministic Execution Rule |
 | :--- | :--- | :--- |
-| **Target 1 (Lock in Capital):** | **$20.91** (`+25.0%` upside) | Cash Multiple Re-Rating Target (+25% Mean Reversion, Trim 50%) |
-| **Target 2 (Full Fair Value):** | **$25.09** (`+50.0%` upside) | Full Historical Valuation Exit (+50% Re-rating, Trim 50%) |
-| **Safety Stop Loss:** | **$12.66** | Structural Degradation Stop (-15.0% from VWAP $14.90) |
-| **Catastrophic Stop Loss (Non-Negotiable):** | **$11.18** (-25.0% from VWAP $14.90) | Mandatory immediate liquidation overriding any delay for periodic filings. |
+| **Target 1 (Lock in Capital):** | **$22.45** (`+25.0%` upside) | Cash Multiple Re-Rating Target (+25% Mean Reversion, Trim 50%) |
+| **Target 2 (Full Fair Value):** | **$26.94** (`+50.0%` upside) | Full Historical Valuation Exit (+50% Re-rating, Trim 50%) |
+| **Safety Stop Loss:** | **$13.71** | Structural Degradation Stop (-15.0% from VWAP $16.13) |
+| **Catastrophic Stop Loss (Non-Negotiable):** | **$12.10** (-25.0% from VWAP $16.13) | Mandatory immediate liquidation overriding any delay for periodic filings. |
 | **Elevated Volume Exit Trigger:** | `≥ 2.5x – 3.0x ADDV` | Elevated Volume Exit Trigger: If 30d volume ratio >= 3.0x ADDV while price touches upper valuation corridor bounds, scale 50% directly into elevated market liquidity. |
 
 <details markdown="1">
@@ -216,7 +216,7 @@
 
 No credit-based monitoring verdict is assigned while these inputs are unverified.
 
-**Macro Credit Benchmark (Broad Regime Index, 2026-11-27 — Not Issuer Quote):** Treasury 2Y `4.74%` / 5Y `4.76%` / 10Y `4.93%` | ICE BofA BBB `6.10%` (`122 bps` OAS) | US HY `8.42%` (`368 bps` OAS).
+**Macro Credit Benchmark (Broad Regime Index, 2026-11-30 — Not Issuer Quote):** Treasury 2Y `4.74%` / 5Y `4.76%` / 10Y `4.93%` | ICE BofA BBB `6.12%` (`121 bps` OAS) | US HY `8.38%` (`360 bps` OAS).
 
 <details markdown="1">
 <summary>How to interpret credit data and missing coverage</summary>
@@ -278,21 +278,21 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Valuation Corridor Metric | Audited Reading & Historical Context |
 | :--- | :--- |
-| **5-Year Price Corridor:** | **`$6.17 – $28.48`** \| `[$6.17 ────────────────●─── $28.48] (83th %-tile)` |
+| **5-Year Price Corridor:** | **`$6.17 – $28.48`** \| `[$6.17 ─────────────────●── $28.48] (90th %-tile)` |
 | **52-Week Price Range:** | `$9.84 – $17.49` (Cycle Regime: `⚠️ Late Cycle / Momentum Zone (Top Quintile)`) |
-| **Primary Valuation Multiple:** | **`10.1x`** P/FCF vs. 5-Year Median `8.8x` (`65th %-tile` — ⚖️ Historical Fair Value) |
+| **Primary Valuation Multiple:** | **`10.8x`** P/FCF vs. 5-Year Median `8.8x` (`82th %-tile` — ⚠️ Multiple Expansion) |
 
 <details markdown="1">
 <summary>🔎 <b>Click to Expand 5-Year Historical Valuation Multiples & Mean Reversion Targets</b></summary>
 
 | Valuation Multiple | Current Multiple | 5Y Historical Range (Min – Med – Max) | 5Y %-tile | Mean Reversion Target | Upside to 5Y Median | Valuation Posture |
 | :--- | ---: | :---: | ---: | ---: | ---: | :--- |
-| **P/FCF** | **`10.1x`** | `6.1x – 8.8x – 12.8x` | `65%` | **$14.68** | `-12.3%` | ⚖️ Historical Fair Value |
-| **P/EBIT** | **`12.4x`** | `5.7x – 11.9x – 21.6x` | `56%` | **$16.06** | `-4.0%` | ⚖️ Historical Fair Value |
-| **P/TBV** | **`4.4x`** | `0.9x – 3.2x – 5.8x` | `89%` | **$12.35** | `-26.2%` | ⚠️ Multiple Expansion |
-| **P/S** | **`1.1x`** | `0.3x – 0.8x – 1.2x` | `92%` | **$13.22** | `-21.0%` | ⚠️ Multiple Expansion |
+| **P/FCF** | **`10.8x`** | `6.1x – 8.8x – 12.8x` | `82%` | **$14.68** | `-18.3%` | ⚠️ Multiple Expansion |
+| **P/EBIT** | **`13.4x`** | `5.7x – 11.9x – 21.6x` | `58%` | **$16.06** | `-10.6%` | ⚖️ Historical Fair Value |
+| **P/TBV** | **`4.7x`** | `0.9x – 3.2x – 5.8x` | `93%` | **$12.35** | `-31.2%` | ⚠️ Multiple Expansion |
+| **P/S** | **`1.1x`** | `0.3x – 0.8x – 1.2x` | `97%` | **$13.22** | `-26.4%` | ⚠️ Multiple Expansion |
 
-> **Forensic Mean Reversion Verdict:** **Historical Fair Value Multiple.** TBCH trades at `10.1x` P/FCF (65th percentile of 5-year history). Valuation aligns with historical norms (5-year median: `8.8x`).
+> **Forensic Mean Reversion Verdict:** **Elevated Valuation Multiple.** TBCH trades at `10.8x` P/FCF (82th percentile of 5-year history), representing multiple expansion above its 5-year historical median (`8.8x`).
 
 </details>
 
@@ -320,10 +320,10 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Company & Ticker | Relative Scale | Market Cap | FCF Yield | Net Cash / Share | Piotroski F | Altman Z |
 | :--- | :---: | ---: | ---: | ---: | :---: | :---: |
-| **TBCH** (Turtle Beach Corp) | `[Subject Firm]` | **$300.1M** | **13.6%** | **-$4.23** | **7/9** | **2.12 (Grey)** |
-| **LITE** (Lumentum Holdings Inc.) | `[Industry Leader: 144x larger]` | $43.2B | 0.8% | +$6.06 | N/A | N/A |
-| **ESE** (ESCO TECHNOLOGIES INC) | `[Industry Leader: 18x larger]` | $5.5B | 3.8% | -$2.39 | 3/9 | 5.39 (Safe) |
-| **NSSC** (NAPCO SECURITY TECHNOL..) | `[Industry Leader: 3.6x larger]` | $1.1B | 4.6% | +$3.32 | 5/9 | 23.48 (Safe) |
+| **TBCH** (Turtle Beach Corp) | `[Subject Firm]` | **$322.2M** | **12.7%** | **-$4.23** | **7/9** | **2.20 (Grey)** |
+| **LITE** (Lumentum Holdings Inc.) | `[Industry Leader: 134x larger]` | $43.2B | 0.8% | +$6.06 | N/A | N/A |
+| **ESE** (ESCO TECHNOLOGIES INC) | `[Industry Leader: 17x larger]` | $5.5B | 3.8% | -$2.39 | 3/9 | 5.39 (Safe) |
+| **NSSC** (NAPCO SECURITY TECHNOL..) | `[Industry Leader: 3.4x larger]` | $1.1B | 4.6% | +$3.32 | 5/9 | 23.48 (Safe) |
 
 > - `*` = Financial institution / REIT where industrial debt formulas (Altman Z, Piotroski) are not applicable.
 > - **Asymmetry Edge:** Highlights when a small-cap subject company commands higher FCF yields and positive net cash cushions compared to debt-laden mega-cap industry leaders.
@@ -383,7 +383,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Audit Vault Parameter | Specification |
 | :--- | :--- |
-| **Generated** | `2026-12-01 14:42 UTC` |
+| **Generated** | `2026-12-01 21:44 UTC` |
 | **TTM Window (4 Discrete Quarters)** | `2025-12-31 -> 2026-09-30` |
 | **Display Units** | USD in `$ Millions` (`$M`), Shares in `Millions` (`M`). Full unrounded precision is stored in `facts.csv` and `statements/*.csv`. |
 | **Cell Codes** | `*` = `DERIVED` (exact filing arithmetic: YTD subtraction, `Gross Profit`, `Free Cash Flow`, or 4Q `TTM` sum) \| `NR` = Not Reported in SEC XBRL \| `NA` = Mathematically Not Applicable. |
@@ -634,7 +634,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | **ROCE Pct** | 13.41% | -51.97% | -17.56% | 11.43% | 15.17% | 5.81% |
 | **ROIC Pct** | 16.13% | -38.66% | -17.53% | 9.41% | 12.69% | 4.95% |
 | **Total Shareholder Return USD** | $4.9M | `NR` | $974,000 | $27.8M | $19.0M | $29.1M |
-| **Shareholder Yield Pct** | 1.63% | `NR` | 0.32% | 9.25% | 6.32% | 9.71% |
+| **Shareholder Yield Pct** | 1.52% | `NR` | 0.30% | 8.62% | 5.89% | 9.05% |
 
 ### 5-Year & 10-Year Return on Capital Consistency (`ROIC`, `ROCE`, `ROE`)
 
@@ -653,7 +653,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | Forensic Model | Score / Reading | Status / Threshold |
 | :--- | :--- | :--- |
 | **Piotroski F-Score (9-Point Quality)** | **7 / 9** | `8-9` Strong, `5-7` Neutral, `<=4` Weak |
-| **Altman Z-Score (Bankruptcy / Solvency)** | **2.12** (GREY ZONE (1.81 - 2.99)) | `> 2.99` Safe, `1.81 - 2.99` Grey, `< 1.81` Distress |
+| **Altman Z-Score (Bankruptcy / Solvency)** | **2.20** (GREY ZONE (1.81 - 2.99)) | `> 2.99` Safe, `1.81 - 2.99` Grey, `< 1.81` Distress |
 | **Beneish M-Score (Earnings Manipulation)** | `NR` | `<= -1.78` Clean, `> -1.78` Manipulation Risk |
 | **SBC / Operating Cash Flow Spread (TTM)** | `NR` | `< 10%` Disciplined, `> 20%` Aggressive Stock Handouts |
 | **Serial Acquirer Roll-Up Dilution Audit** | **WARNING: Serial Roll-Up Dilution Risk** | 5Y M&A = `916.9%` of 5Y FCF; Goodwill+Intang = `31.3%` of Assets |
@@ -666,7 +666,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | FCF / Price (`FCF/P`) | Earnings / Price (`E/P`) | Tangible Book / Price (`TBV/P`) | Sales / Price (`Sales/P`) | EBIT / EV (`EBIT/EV`) | FCF / EV (`FCF/EV`) |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| **13.59%** | **-0.17%** | **2.48%** | **100.63%** | **2.58%** | **10.85%** |
+| **12.66%** | **-0.16%** | **2.31%** | **93.73%** | **2.44%** | **10.24%** |
 
 ### Synthetic Deleveraging Calculator (Balance Sheet Debt Paydown Capacity)
 
@@ -678,7 +678,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | TTM Free Cash Flow | Current Enterprise Value | Implied 10Y FCF CAGR Priced In | Zero-Growth Intrinsic Share Price Floor |
 | ---: | ---: | ---: | ---: |
-| $40.8M | $376.0M | `-3.01%` | **`$21.72`** |
+| $40.8M | $398.1M | `-2.20%` | **`$21.72`** |
 
 ---
 
