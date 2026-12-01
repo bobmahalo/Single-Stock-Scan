@@ -8,11 +8,13 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (28 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (39 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
+- [ACN Report](ACN.html)
 - [AKAM Report](AKAM.html)
 - [APTV Report](APTV.html)
 - [CAT Report](CAT.html)
+- [COO Report](COO.html)
 - [CRMD Report](CRMD.html)
 - [CRON Report](CRON.html)
 - [CRTO Report](CRTO.html)
@@ -20,28 +22,37 @@ Welcome to the central hub for all deep-dive stock scans.
 - [DINO Report](DINO.html)
 - [DLTH Report](DLTH.html)
 - [EXE Report](EXE.html)
-- [GCO Report](GCO.html)
+- [GAP Report](GAP.html)
 - [GOOGL Report](GOOGL.html)
 - [HOG Report](HOG.html)
 - [INTU Report](INTU.html)
 - [IZEA Report](IZEA.html)
+- [LEA Report](LEA.html)
 - [LOVE Report](LOVE.html)
 - [LRN Report](LRN.html)
 - [M Report](M.html)
+- [MPC Report](MPC.html)
 - [NKE Report](NKE.html)
 - [NVDA Report](NVDA.html)
 - [PYPL Report](PYPL.html)
+- [RSI Report](RSI.html)
 - [SCHW Report](SCHW.html)
+- [SIG Report](SIG.html)
 - [SND Report](SND.html)
+- [SNDK Report](SNDK.html)
+- [SPB Report](SPB.html)
+- [STRA Report](STRA.html)
 - [STRT Report](STRT.html)
+- [TBCH Report](TBCH.html)
 - [UEIC Report](UEIC.html)
+- [UPWK Report](UPWK.html)
 - [ZDGE Report](ZDGE.html)
 - [ZUMZ Report](ZUMZ.html)
 
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (20 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (21 Frozen Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
 
@@ -51,6 +62,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [CULP Report](CULP.html) — *Quarantined Pass | 2026-10-29*
 - [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-05*
 - [DXC Report](DXC.html) — *Quarantined Pass | 2026-11-15*
+- [GCO Report](GCO.html) — *Aged >30D Snapshot | 2026-10-29*
 - [GLND Report](GLND.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [GME Report](GME.html) — *Aged >30D Snapshot | 2026-10-26*
 - [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
@@ -63,7 +75,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [RR Report](RR.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [SBH Report](SBH.html) — *Aged >30D Snapshot | 2026-10-29*
 - [TTWO Report](TTWO.html) — *Quarantined Pass | 2026-11-22*
-- [UFI Report](UFI.html) — *Quarantined Pass | 2026-11-30*
+- [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-01*
 - [ULS Report](ULS.html) — *Aged >30D Snapshot | 2026-10-29*
 
 </details>
