@@ -4,9 +4,9 @@
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
-> **Generated:** `2026-12-01 21:44 UTC` | **CIK:** `0000832988` | **SIC:** `5944` | **FYE:** `Feb 01`  
-> **Current Price:** `$107.97` | **Market Cap:** `$4.14B` | **Enterprise Value:** `$4.83B`  
-> **TTM Free Cash Flow Yield:** **`13.0%`** (SBC-Adjusted: **`12.2%`**)
+> **Generated:** `2026-12-02 14:40 UTC` | **CIK:** `0000832988` | **SIC:** `5944` | **FYE:** `Feb 01`  
+> **Current Price:** `$101.49` | **Market Cap:** `$3.77B` | **Enterprise Value:** `$4.64B`  
+> **TTM Free Cash Flow Yield:** **`13.9%`** (SBC-Adjusted: **`13.2%`**)
 
 ---
 
@@ -18,9 +18,9 @@
 │                     VERDICT: CASH COW / DEEP VALUE PLAY                      │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ ASYMMETRIC PAYOFF PROFILE: 0.3x : 1.0 (Unfavorable Skew <1.0x)*              │
-│ • Downside to Tangible Book Floor:   -72.6% ($29.62 vs $107.97)*             │
-│ • Upside to Intrinsic Fair Value:    +25.0% ($134.96 Target 1)               │
-│ • Catalytic Convergence Target:      +50.0% ($161.95 Target 2)               │
+│ • Downside to Tangible Book Floor:   -73.2% ($27.18 vs $101.49)*             │
+│ • Upside to Intrinsic Fair Value:    +25.0% ($126.86 Target 1)               │
+│ • Catalytic Convergence Target:      +50.0% ($152.23 Target 2)               │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -44,9 +44,9 @@
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |
 | :--- | :---: | :--- | :--- |
-| **🛡️ Financial Health:** | <nobr>`[🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜]  7/10`</nobr> | • **Piotroski:** `8/9`<br>• **Altman Z:** `3.40` (SAFE (> 2.99))<br>• **Beneish M:** `N/A` | • Piotroski ≥ 7<br>• Altman Z ≥ 3.0 (Safe Zone)<br>• Beneish M < -1.78 (Clean) |
-| **💎 Valuation Asymmetry:** | <nobr>`[🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜]  3/10`</nobr> | • **FCF Yield:** `13.0%`<br>• **Net Cash:** `$-18.21/sh` (-16.9% of price)<br>• **Graham NCAV:** `$-27.00/sh` | • FCF Yield ≥ 10.0%<br>• Net Cash > $0 (Ex-Debt)<br>• Price ≤ 0.67 × NCAV (Net-Net) |
-| **🏛️ Capital Discipline:** | <nobr>`[🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜]  7/10`</nobr> | • **1Y Shares:** `-6.4%` (Cannibal Buyback)<br>• **SBC % OCF:** `4.4%`<br>• **Insiders:** `$-863K` | • Cannibal Buybacks ≤ 0.0% Dilution<br>• SBC ≤ 30.0% of OCF<br>• C-Suite Cluster Buying |
+| **🛡️ Financial Health:** | <nobr>`[🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜]  7/10`</nobr> | • **Piotroski:** `8/9`<br>• **Altman Z:** `3.33` (SAFE (> 2.99))<br>• **Beneish M:** `N/A` | • Piotroski ≥ 7<br>• Altman Z ≥ 3.0 (Safe Zone)<br>• Beneish M < -1.78 (Clean) |
+| **💎 Valuation Asymmetry:** | <nobr>`[🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜]  3/10`</nobr> | • **FCF Yield:** `13.9%`<br>• **Net Cash:** `$-23.43/sh` (-23.1% of price)<br>• **Graham NCAV:** `$-30.87/sh` | • FCF Yield ≥ 10.0%<br>• Net Cash > $0 (Ex-Debt)<br>• Price ≤ 0.67 × NCAV (Net-Net) |
+| **🏛️ Capital Discipline:** | <nobr>`[🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜]  7/10`</nobr> | • **1Y Shares:** `-8.8%` (Cannibal Buyback)<br>• **SBC % OCF:** `4.0%`<br>• **Insiders:** `$-863K` | • Cannibal Buybacks ≤ 0.0% Dilution<br>• SBC ≤ 30.0% of OCF<br>• C-Suite Cluster Buying |
 
 <details markdown="1">
 <summary>💡 <b>[*] Forensic Factor Radar & Warning Guide (Why the flags matter)</b></summary>
@@ -79,12 +79,12 @@
 
 | Balance Sheet Metric | Per-Share Value | % of Share Price | Forensic Margin of Safety |
 | :--- | ---: | ---: | :--- |
-| **Current Market Price** | **$107.97** | `100.0%` | Baseline entry quote |
-| **Net Cash Floor (Ex-Debt)** | **$-18.21/sh** | `-16.9%` | Net debt obligations exceed cash (`Cash $526.8M - Debt $1.22B = -$697.6M` across 38.3M sh) |
-| **Graham NCAV Floor** | **$-27.00/sh** | `-25.0%` | Negative net current asset value (`Curr. Assets $2.72B - Total Liab. $3.75B = -$1.03B`) |
-| **Tangible Book Value** | **$29.62/sh** | `27.4%` | Tangible physical assets cover 27.4% of price (`Total Tangible Equity: $1.13B`) |
-| **Zero-Growth DCF Floor** | **$141.60** | `131.1%` | Intrinsic value assuming zero future earnings growth |
-| **5-Year Price Corridor** | **$45.55 – $129.26** | `97th %-tile` | ⚠️ Late Cycle / Momentum Zone (Top Quintile) |
+| **Current Market Price** | **$101.49** | `100.0%` | Baseline entry quote |
+| **Net Cash Floor (Ex-Debt)** | **$-23.43/sh** | `-23.1%` | Net debt obligations exceed cash (`Cash $341.4M - Debt $1.21B = -$869.9M` across 37.1M sh) |
+| **Graham NCAV Floor** | **$-30.87/sh** | `-30.4%` | Negative net current asset value (`Curr. Assets $2.71B - Total Liab. $3.86B = -$1.15B`) |
+| **Tangible Book Value** | **$27.18/sh** | `26.8%` | Tangible physical assets cover 26.8% of price (`Total Tangible Equity: $1.01B`) |
+| **Zero-Growth DCF Floor** | **$138.08** | `136.1%` | Intrinsic value assuming zero future earnings growth |
+| **5-Year Price Corridor** | **$45.55 – $129.26** | `90th %-tile` | ⚠️ Late Cycle / Momentum Zone (Top Quintile) |
 
 <details markdown="1">
 <summary>💡 <b>What is the "Downside Floor" & Margin of Safety?</b></summary>
@@ -108,9 +108,9 @@
 
 | Tranche | Order Type | Target Price | Allocation USD | Target Shares | Trigger Condition |
 | :---: | :---: | ---: | ---: | ---: | :--- |
-| **T1** | `MARKET` | **$107.97** | $1,166.55 (33.3%) | 10 | Stage 2 Forensic Triage Pass (Immediate Baseline Exposure) |
-| **T2** | `LIMIT` | **$97.70** | $1,166.55 (33.3%) | 11 | -9.5% Support Retest (Volatility-Adjusted (14-Period ATR 9.5%) Limit) |
-| **T3** | `LIMIT` | **$87.42** | $1,166.90 (33.3%) | 13 | -19.0% Capitulation Wick / Liquidity Flush (Volatility-Adjusted (14-Period ATR 9.5%) Deep Liquidity Limit) |
+| **T1** | `MARKET` | **$101.49** | $1,166.55 (33.3%) | 11 | Stage 2 Forensic Triage Pass (Immediate Baseline Exposure) |
+| **T2** | `LIMIT` | **$91.22** | $1,166.55 (33.3%) | 12 | -10.1% Support Retest (Volatility-Adjusted (14-Period ATR 10.1%) Limit) |
+| **T3** | `LIMIT` | **$80.95** | $1,166.90 (33.3%) | 14 | -20.2% Capitulation Wick / Liquidity Flush (Volatility-Adjusted (14-Period ATR 10.1%) Deep Liquidity Limit) |
 
 <details markdown="1">
 <summary>💡 <b>Why 3 Tranches? (How pros buy without getting chopped up)</b></summary>
@@ -130,10 +130,10 @@
 
 | Exit / Stop Parameter | Target Price & Upside | Deterministic Execution Rule |
 | :--- | :--- | :--- |
-| **Target 1 (Lock in Capital):** | **$134.96** (`+25.0%` upside) | Cash Multiple Re-Rating Target (+25% Mean Reversion, Trim 50%) |
-| **Target 2 (Full Fair Value):** | **$161.95** (`+50.0%` upside) | Full Historical Valuation Exit (+50% Re-rating, Trim 50%) |
-| **Safety Stop Loss:** | **$82.27** | Structural Degradation Stop (-15.0% from VWAP $96.79) |
-| **Catastrophic Stop Loss (Non-Negotiable):** | **$72.59** (-25.0% from VWAP $96.79) | Mandatory immediate liquidation overriding any delay for periodic filings. |
+| **Target 1 (Lock in Capital):** | **$126.86** (`+25.0%` upside) | Cash Multiple Re-Rating Target (+25% Mean Reversion, Trim 50%) |
+| **Target 2 (Full Fair Value):** | **$152.23** (`+50.0%` upside) | Full Historical Valuation Exit (+50% Re-rating, Trim 50%) |
+| **Safety Stop Loss:** | **$76.83** | Structural Degradation Stop (-15.0% from VWAP $90.39) |
+| **Catastrophic Stop Loss (Non-Negotiable):** | **$67.79** (-25.0% from VWAP $90.39) | Mandatory immediate liquidation overriding any delay for periodic filings. |
 | **Elevated Volume Exit Trigger:** | `≥ 2.5x – 3.0x ADDV` | Elevated Volume Exit Trigger: If 30d volume ratio >= 3.0x ADDV while price touches upper valuation corridor bounds, scale 50% directly into elevated market liquidity. |
 
 <details markdown="1">
@@ -183,12 +183,12 @@
 
 | Balance Sheet Solvency Metric | Audited Reading & Maturity Stress Test |
 | :--- | :--- |
-| **Total Bank Cash vs. Total Debt:** | Cash: `$526.8M` vs. Total Debt: `$1.22B` |
-| **Remaining Net Debt:** | **`$697.6M`** |
-| **Years of FCF to Extinguish Debt:** | **`1.3 years`** |
+| **Total Bank Cash vs. Total Debt:** | Cash: `$341.4M` vs. Total Debt: `$1.21B` |
+| **Remaining Net Debt:** | **`$869.9M`** |
+| **Years of FCF to Extinguish Debt:** | **`1.66 years`** |
 | **Contractual Debt Maturity Wall (12–24M):** | Due in Year 1: `$147.8M` \| Due in Year 2: `$0.0M` (10-K 2024-02-03 — Total 24M Due: **`$147.8M`**) |
 | **Revolver Liquidity Headroom:** | Available: **`N/A`** of `$400.0M` Max (2014-05-03) *(Committed facility; separate from bank cash)* |
-| **Maturity Wall Risk Verdict:** | `FULLY_COVERED_BY_CASH` — Cash reserves ($526.8M) cover 3.6x of 24M debt maturities ($147.8M, 10-K (2024-02-03)). Can extinguish near-term debt without operational cash. |
+| **Maturity Wall Risk Verdict:** | `FULLY_COVERED_BY_CASH` — Cash reserves ($341.4M) cover 2.3x of 24M debt maturities ($147.8M, 10-K (2024-02-03)). Can extinguish near-term debt without operational cash. |
 
 <details markdown="1">
 <summary>💡 <b>Why the Debt Extinguishment Clock Matters</b></summary>
@@ -241,7 +241,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Capital Allocation Metric | Audited Reading & Context |
 | :--- | :--- |
-| **1-Year Share Count Trend:** | `-6.4%` — **Retired 6.4% of shares** (Cannibal Buyback) |
+| **1-Year Share Count Trend:** | `-8.8%` — **Retired 8.8% of shares** (Cannibal Buyback) |
 | **5-Year Cumulative Operating Cash Flow:** | **`$3.87B`** across 5 fiscal years (FY2022–FY2026 (5 Years)) |
 | **Capital Allocation Posture:** | ⚖️ **Balanced Capital Deployment** (18.1% capex, 35.3% shareholder return, +23.0% retained) |
 
@@ -279,21 +279,21 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Valuation Corridor Metric | Audited Reading & Historical Context |
 | :--- | :--- |
-| **5-Year Price Corridor:** | **`$45.55 – $129.26`** \| `[$45.55 ──────────────────●─ $129.26] (97th %-tile)` |
+| **5-Year Price Corridor:** | **`$45.55 – $129.26`** \| `[$45.55 ─────────────────●── $129.26] (90th %-tile)` |
 | **52-Week Price Range:** | `$71.62 – $129.26` (Cycle Regime: `⚠️ Late Cycle / Momentum Zone (Top Quintile)`) |
-| **Primary Valuation Multiple:** | **`8.6x`** P/FCF vs. 5-Year Median `6.9x` (`69th %-tile` — ⚖️ Historical Fair Value) |
+| **Primary Valuation Multiple:** | **`8.0x`** P/FCF vs. 5-Year Median `6.9x` (`63th %-tile` — ⚖️ Historical Fair Value) |
 
 <details markdown="1">
 <summary>🔎 <b>Click to Expand 5-Year Historical Valuation Multiples & Mean Reversion Targets</b></summary>
 
 | Valuation Multiple | Current Multiple | 5Y Historical Range (Min – Med – Max) | 5Y %-tile | Mean Reversion Target | Upside to 5Y Median | Valuation Posture |
 | :--- | ---: | :---: | ---: | ---: | ---: | :--- |
-| **P/FCF** | **`8.6x`** | `3.0x – 6.9x – 14.0x` | `69%` | **$87.39** | `-19.1%` | ⚖️ Historical Fair Value |
-| **P/EBIT** | **`11.4x`** | `3.7x – 8.3x – 41.3x` | `77%` | **$78.79** | `-27.0%` | ⚠️ Multiple Expansion |
-| **P/TBV** | **`2.9x`** | `1.5x – 3.5x – 7.4x` | `30%` | **$128.80** | `+19.3%` | ⚖️ Historical Fair Value |
-| **P/S** | **`0.7x`** | `0.3x – 0.6x – 0.8x` | `78%` | **$90.96** | `-15.8%` | ⚠️ Multiple Expansion |
+| **P/FCF** | **`8.0x`** | `3.0x – 6.9x – 14.0x` | `63%` | **$87.39** | `-13.9%` | ⚖️ Historical Fair Value |
+| **P/EBIT** | **`10.7x`** | `3.7x – 8.3x – 41.3x` | `76%` | **$78.79** | `-22.4%` | ⚠️ Multiple Expansion |
+| **P/TBV** | **`2.7x`** | `1.5x – 3.5x – 7.4x` | `27%` | **$128.80** | `+26.9%` | ⚖️ Historical Fair Value |
+| **P/S** | **`0.6x`** | `0.3x – 0.6x – 0.8x` | `70%` | **$90.96** | `-10.4%` | ⚖️ Historical Fair Value |
 
-> **Forensic Mean Reversion Verdict:** **Historical Fair Value Multiple.** SIG trades at `8.6x` P/FCF (69th percentile of 5-year history). Valuation aligns with historical norms (5-year median: `6.9x`).
+> **Forensic Mean Reversion Verdict:** **Historical Fair Value Multiple.** SIG trades at `8.0x` P/FCF (63th percentile of 5-year history). Valuation aligns with historical norms (5-year median: `6.9x`).
 
 </details>
 
@@ -321,10 +321,10 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Company & Ticker | Relative Scale | Market Cap | FCF Yield | Net Cash / Share | Piotroski F | Altman Z |
 | :--- | :---: | ---: | ---: | ---: | :---: | :---: |
-| **SIG** (SIGNET JEWELERS LTD) | `[Subject Firm]` | **$4.1B** | **13.0%** | **-$18.21** | **8/9** | **3.40 (Safe)** |
+| **SIG** (SIGNET JEWELERS LTD) | `[Subject Firm]` | **$3.8B** | **13.9%** | **-$23.43** | **8/9** | **3.33 (Safe)** |
 | **ELA** (Envela Corp) | `[Smaller Peer: 0.1x]` | $315.1M | 7.9% | N/A | 6/9 | 11.68 (Safe) |
-| **AMZN** (AMAZON COM INC) | `[Industry Leader: 639x larger]` | $2,643.1B | N/A | -$20.13 | N/A | 3.84 (Safe) |
-| **CVS** (CVS HEALTH Corp) | `[Industry Leader: 25x larger]` | $103.7B | 15.0% | -$47.21 | 6/9 | 2.47 (Grey) |
+| **AMZN** (AMAZON COM INC) | `[Industry Leader: 702x larger]` | $2,643.1B | N/A | -$20.13 | N/A | 3.84 (Safe) |
+| **CVS** (CVS HEALTH Corp) | `[Industry Leader: 28x larger]` | $103.7B | 15.0% | -$47.21 | 6/9 | 2.47 (Grey) |
 
 > - `*` = Financial institution / REIT where industrial debt formulas (Altman Z, Piotroski) are not applicable.
 > - **Asymmetry Edge:** Highlights when a small-cap subject company commands higher FCF yields and positive net cash cushions compared to debt-laden mega-cap industry leaders.
@@ -384,8 +384,8 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Audit Vault Parameter | Specification |
 | :--- | :--- |
-| **Generated** | `2026-12-01 21:44 UTC` |
-| **TTM Window (4 Discrete Quarters)** | `2025-11-01 -> 2026-08-01` |
+| **Generated** | `2026-12-02 14:40 UTC` |
+| **TTM Window (4 Discrete Quarters)** | `2026-01-31 -> 2026-10-31` |
 | **Display Units** | USD in `$ Millions` (`$M`), Shares in `Millions` (`M`). Full unrounded precision is stored in `facts.csv` and `statements/*.csv`. |
 | **Cell Codes** | `*` = `DERIVED` (exact filing arithmetic: YTD subtraction, `Gross Profit`, `Free Cash Flow`, or 4Q `TTM` sum) \| `NR` = Not Reported in SEC XBRL \| `NA` = Mathematically Not Applicable. |
 
@@ -397,15 +397,15 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Cover Page Shares Outstanding** | 49.87M | 45.22M | 44.50M | 42.90M | 40.07M | 38.32M |
-| **Diluted Shares Outstanding** | 63.00M | 56.70M | 54.00M | 44.10M | 41.60M | 39.30M |
+| **Cover Page Shares Outstanding** | 49.87M | 45.22M | 44.50M | 42.90M | 40.07M | 37.12M |
+| **Diluted Shares Outstanding** | 63.00M | 56.70M | 54.00M | 44.10M | 41.60M | 38.20M |
 
 ### Recent Discrete Quarters
 
-| Line Item | 2025-05-03 | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 |
+| Line Item | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 | 2026-10-31 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Cover Page Shares Outstanding** | 41.15M | 40.95M | 40.68M | 40.07M | 39.33M | 38.32M |
-| **Diluted Shares Outstanding** | 42.70M | 41.10M | 41.20M | `NR` | 40.40M | 39.30M |
+| **Cover Page Shares Outstanding** | 40.95M | 40.68M | 40.07M | 39.33M | 38.32M | 37.12M |
+| **Diluted Shares Outstanding** | 41.10M | 41.20M | `NR` | 40.40M | 39.30M | 38.20M |
 
 ### 10-K Item 5 Registered Record Holders (Transfer Agent / DRS Census)
 
@@ -440,33 +440,33 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Revenue** | $7,826.0M | $7,842.1M | $7,171.1M | $6,703.8M | $6,813.6M | $6,818.6M* |
-| **Cost of Revenue** | $4,702.0M | $4,790.0M | $4,345.7M | $4,078.2M | $4,119.0M | $4,155.8M* |
-| **Gross Profit** | $3,124.0M | $3,052.1M | $2,825.4M | $2,625.6M | $2,694.6M | $2,662.8M* |
+| **Revenue** | $7,826.0M | $7,842.1M | $7,171.1M | $6,703.8M | $6,813.6M | $6,773.1M* |
+| **Cost of Revenue** | $4,702.0M | $4,790.0M | $4,345.7M | $4,078.2M | $4,119.0M | $4,108.5M* |
+| **Gross Profit** | $3,124.0M | $3,052.1M | $2,825.4M | $2,625.6M | $2,694.6M | $2,664.6M* |
 | **Research and Development** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Selling General and Admin** | $2,230.9M | $2,214.6M | $2,197.7M | $2,122.6M | $2,173.2M | $2,145.1M* |
+| **Selling General and Admin** | $2,230.9M | $2,214.6M | $2,197.7M | $2,122.6M | $2,173.2M | $2,130.6M* |
 | **Operating Expenses** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Income** | $903.4M | $604.9M | $621.5M | $110.7M | $393.1M | $466.6M* |
+| **Operating Income** | $903.4M | $604.9M | $621.5M | $110.7M | $393.1M | $490.9M* |
 | **Interest Expense** | $16.9M | $13.5M | `NR` | `NR` | `NR` | `NR` |
-| **Pre Tax Income** | $884.4M | $451.2M | $639.8M | $124.2M | $398.1M | $461.1M* |
-| **Income Tax Expense** | $114.5M | $74.5M | -$170.6M | $63.0M | $103.7M | $107.3M* |
-| **Net Income** | $769.9M | $376.7M | $810.4M | $61.2M | $294.4M | $353.8M* |
+| **Pre Tax Income** | $884.4M | $451.2M | $639.8M | $124.2M | $398.1M | $485.5M* |
+| **Income Tax Expense** | $114.5M | $74.5M | -$170.6M | $63.0M | $103.7M | $102.2M* |
+| **Net Income** | $769.9M | $376.7M | $810.4M | $61.2M | $294.4M | $383.3M* |
 
 ### Recent Discrete Quarters
 
-| Line Item | 2025-05-03 | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 |
+| Line Item | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 | 2026-10-31 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Revenue** | $1,541.6M | $1,535.1M | $1,391.8M | $2,345.1M* | $1,553.6M | $1,528.1M |
-| **Cost of Revenue** | $942.8M | $943.2M | $873.0M | $1,360.0M* | $997.1M | $925.7M |
-| **Gross Profit** | $598.8M | $591.9M | $518.8M | $985.1M* | $556.5M | $602.4M |
+| **Revenue** | $1,535.1M | $1,391.8M | $2,345.1M* | $1,553.6M | $1,528.1M | $1,346.3M |
+| **Cost of Revenue** | $943.2M | $873.0M | $1,360.0M* | $997.1M | $925.7M | $825.7M |
+| **Gross Profit** | $591.9M | $518.8M | $985.1M* | $556.5M | $602.4M | $520.6M |
 | **Research and Development** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Selling General and Admin** | $526.0M | $505.3M | $485.3M | $656.6M* | $509.6M | $493.6M |
+| **Selling General and Admin** | $505.3M | $485.3M | $656.6M* | $509.6M | $493.6M | $470.8M |
 | **Operating Expenses** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Income** | $48.1M | $2.8M | $23.9M | $318.3M* | $36.9M | $87.5M |
+| **Operating Income** | $2.8M | $23.9M | $318.3M* | $36.9M | $87.5M | $48.2M |
 | **Interest Expense** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Pre Tax Income** | $45.6M | $5.1M | $25.2M | $322.2M* | $40.8M | $72.9M |
-| **Income Tax Expense** | $12.1M | $14.2M | $5.2M | $72.2M* | $9.1M | $20.8M |
-| **Net Income** | $33.5M | -$9.1M | $20.0M | $250.0M* | $31.7M | $52.1M |
+| **Pre Tax Income** | $5.1M | $25.2M | $322.2M* | $40.8M | $72.9M | $49.6M |
+| **Income Tax Expense** | $14.2M | $5.2M | $72.2M* | $9.1M | $20.8M | $100,000 |
+| **Net Income** | -$9.1M | $20.0M | $250.0M* | $31.7M | $52.1M | $49.5M |
 
 ## 3. Balance Sheet (Point-in-Time Snapshots)
 
@@ -474,53 +474,53 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Cash and Equivalents** | $1,418.3M | $1,166.8M | $1,378.7M | $604.0M | $874.8M | $526.8M |
+| **Cash and Equivalents** | $1,418.3M | $1,166.8M | $1,378.7M | $604.0M | $874.8M | $341.4M |
 | **Short Term Investments** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Accounts Receivable** | $18.3M | $14.5M | `NR` | `NR` | `NR` | `NR` |
-| **Inventory** | $2,060.4M | $2,150.3M | $1,936.6M | $1,937.3M | $1,940.1M | $1,959.4M |
-| **Total Current Assets** | $3,730.4M | $3,507.1M | $3,536.6M | $2,712.2M | $3,023.5M | $2,717.7M |
-| **Property Plant and Equipment Net** | $575.9M | $586.5M | $497.7M | $506.5M | $498.8M | $491.1M |
-| **Goodwill** | $484.6M | $751.7M | $754.5M | $482.0M | $428.4M | $433.8M |
-| **Intangible Assets Ex Goodwill** | $314.2M | $407.4M | $402.8M | $307.2M | $286.4M | $266.9M |
-| **Total Assets** | $6,575.1M | $6,620.4M | $6,813.2M | $5,726.6M | $5,952.1M | $5,587.8M |
-| **Accounts Payable** | $899.8M | $879.0M | $735.1M | $767.0M | $772.1M | $605.3M |
-| **Deferred Revenue** | $341.3M | $369.5M | $362.9M | $362.5M | $377.1M | $371.6M |
+| **Inventory** | $2,060.4M | $2,150.3M | $1,936.6M | $1,937.3M | $1,940.1M | $2,136.8M |
+| **Total Current Assets** | $3,730.4M | $3,507.1M | $3,536.6M | $2,712.2M | $3,023.5M | $2,713.5M |
+| **Property Plant and Equipment Net** | $575.9M | $586.5M | $497.7M | $506.5M | $498.8M | $499.4M |
+| **Goodwill** | $484.6M | $751.7M | $754.5M | $482.0M | $428.4M | $433.9M |
+| **Intangible Assets Ex Goodwill** | $314.2M | $407.4M | $402.8M | $307.2M | $286.4M | $266.8M |
+| **Total Assets** | $6,575.1M | $6,620.4M | $6,813.2M | $5,726.6M | $5,952.1M | $5,569.2M |
+| **Accounts Payable** | $899.8M | $879.0M | $735.1M | $767.0M | $772.1M | $705.0M |
+| **Deferred Revenue** | $341.3M | $369.5M | $362.9M | $362.5M | $377.1M | $366.7M |
 | **Short Term Debt** | $0 | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Lease Liability Current** | $300.0M | $288.2M | $260.3M | $279.9M | $286.9M | $283.1M |
-| **Total Current Liabilities** | $2,070.7M | $2,248.1M | $1,976.0M | $1,831.5M | $1,888.8M | $1,658.5M |
+| **Operating Lease Liability Current** | $300.0M | $288.2M | $260.3M | $279.9M | $286.9M | $274.4M |
+| **Total Current Liabilities** | $2,070.7M | $2,248.1M | $1,976.0M | $1,831.5M | $1,888.8M | $1,736.9M |
 | **Long Term Debt** | $147.1M | $147.4M | $0 | $0 | `NR` | `NR` |
-| **Operating Lease Liability Noncurrent** | $1,005.1M | $894.7M | $835.7M | $900.0M | $930.4M | $941.3M |
+| **Operating Lease Liability Noncurrent** | $1,005.1M | $894.7M | $835.7M | $900.0M | $930.4M | $936.9M |
 | **Convertible Debt** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Total Liabilities** | $4,359.0M | $4,388.0M | $3,991.2M | $3,874.8M | $3,985.9M | $3,752.2M |
-| **Retained Earnings** | $2,877.4M | $3,144.8M | $3,835.0M | $3,745.5M | $3,986.9M | $4,042.6M |
-| **Total Equity** | $1,564.0M | $1,578.6M | $2,166.5M | $1,851.8M | $1,966.2M | $1,835.6M |
-| **Total Liabilities and Equity** | $6,575.1M | $6,620.4M | $6,813.2M | $5,726.6M | $5,952.1M | $5,587.8M |
+| **Total Liabilities** | $4,359.0M | $4,388.0M | $3,991.2M | $3,874.8M | $3,985.9M | $3,859.5M |
+| **Retained Earnings** | $2,877.4M | $3,144.8M | $3,835.0M | $3,745.5M | $3,986.9M | $4,078.8M |
+| **Total Equity** | $1,564.0M | $1,578.6M | $2,166.5M | $1,851.8M | $1,966.2M | $1,709.7M |
+| **Total Liabilities and Equity** | $6,575.1M | $6,620.4M | $6,813.2M | $5,726.6M | $5,952.1M | $5,569.2M |
 
 ### Recent Discrete Quarters
 
-| Line Item | 2025-05-03 | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 |
+| Line Item | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 | 2026-10-31 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Cash and Equivalents** | $264.1M | $281.4M | $234.7M | $874.8M | $602.8M | $526.8M |
+| **Cash and Equivalents** | $281.4M | $234.7M | $874.8M | $602.8M | $526.8M | $341.4M |
 | **Short Term Investments** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Accounts Receivable** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Inventory** | $2,006.5M | $1,986.6M | $2,111.7M | $1,940.1M | $1,994.0M | $1,959.4M |
-| **Total Current Assets** | $2,467.1M | $2,464.5M | $2,565.8M | $3,023.5M | $2,816.3M | $2,717.7M |
-| **Property Plant and Equipment Net** | $492.5M | $477.7M | $473.0M | $498.8M | $487.7M | $491.1M |
-| **Goodwill** | $482.0M | $428.4M | $428.4M | $428.4M | $428.4M | $433.8M |
-| **Intangible Assets Ex Goodwill** | $307.6M | $291.5M | $291.2M | $286.4M | $286.3M | $266.9M |
-| **Total Assets** | $5,451.9M | $5,342.8M | $5,410.8M | $5,952.1M | $5,728.9M | $5,587.8M |
-| **Accounts Payable** | $572.1M | $512.7M | $656.3M | $772.1M | $693.2M | $605.3M |
-| **Deferred Revenue** | $366.7M | $360.7M | $350.4M | $377.1M | $382.0M | $371.6M |
+| **Inventory** | $1,986.6M | $2,111.7M | $1,940.1M | $1,994.0M | $1,959.4M | $2,136.8M |
+| **Total Current Assets** | $2,464.5M | $2,565.8M | $3,023.5M | $2,816.3M | $2,717.7M | $2,713.5M |
+| **Property Plant and Equipment Net** | $477.7M | $473.0M | $498.8M | $487.7M | $491.1M | $499.4M |
+| **Goodwill** | $428.4M | $428.4M | $428.4M | $428.4M | $433.8M | $433.9M |
+| **Intangible Assets Ex Goodwill** | $291.5M | $291.2M | $286.4M | $286.3M | $266.9M | $266.8M |
+| **Total Assets** | $5,342.8M | $5,410.8M | $5,952.1M | $5,728.9M | $5,587.8M | $5,569.2M |
+| **Accounts Payable** | $512.7M | $656.3M | $772.1M | $693.2M | $605.3M | $705.0M |
+| **Deferred Revenue** | $360.7M | $350.4M | $377.1M | $382.0M | $371.6M | $366.7M |
 | **Short Term Debt** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Lease Liability Current** | $286.9M | $290.4M | $293.8M | $286.9M | $292.1M | $283.1M |
-| **Total Current Liabilities** | $1,646.5M | $1,601.2M | $1,712.2M | $1,888.8M | $1,743.4M | $1,658.5M |
-| **Long Term Debt** | $0 | `NR` | $0 | `NR` | `NR` | `NR` |
-| **Operating Lease Liability Noncurrent** | $894.5M | $887.3M | $858.5M | $930.4M | $931.5M | $941.3M |
+| **Operating Lease Liability Current** | $290.4M | $293.8M | $286.9M | $292.1M | $283.1M | $274.4M |
+| **Total Current Liabilities** | $1,601.2M | $1,712.2M | $1,888.8M | $1,743.4M | $1,658.5M | $1,736.9M |
+| **Long Term Debt** | `NR` | $0 | `NR` | `NR` | `NR` | `NR` |
+| **Operating Lease Liability Noncurrent** | $887.3M | $858.5M | $930.4M | $931.5M | $941.3M | $936.9M |
 | **Convertible Debt** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Total Liabilities** | $3,676.2M | $3,614.5M | $3,690.0M | $3,985.9M | $3,831.7M | $3,752.2M |
-| **Retained Earnings** | $3,765.5M | $3,743.1M | $3,749.9M | $3,986.9M | $4,004.3M | $4,042.6M |
-| **Total Equity** | $1,775.7M | $1,728.3M | $1,720.8M | $1,966.2M | $1,897.2M | $1,835.6M |
-| **Total Liabilities and Equity** | $5,451.9M | $5,342.8M | $5,410.8M | $5,952.1M | $5,728.9M | $5,587.8M |
+| **Total Liabilities** | $3,614.5M | $3,690.0M | $3,985.9M | $3,831.7M | $3,752.2M | $3,859.5M |
+| **Retained Earnings** | $3,743.1M | $3,749.9M | $3,986.9M | $4,004.3M | $4,042.6M | $4,078.8M |
+| **Total Equity** | $1,728.3M | $1,720.8M | $1,966.2M | $1,897.2M | $1,835.6M | $1,709.7M |
+| **Total Liabilities and Equity** | $5,342.8M | $5,410.8M | $5,952.1M | $5,728.9M | $5,587.8M | $5,569.2M |
 
 ## 4. Cash Flow Statement
 
@@ -529,32 +529,32 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **Operating Cash Flow** | $1,257.3M | $797.9M | $546.9M | $590.9M | $678.8M | $694.3M* |
-| **Depreciation and Amortization** | $163.5M | $164.5M | $161.9M | $148.2M | $147.5M | $143.3M* |
-| **Stock Based Compensation** | $45.8M | $42.0M | $41.1M | $22.2M | $26.9M | $30.7M* |
-| **Capital Expenditures** | $129.6M | $138.9M | $125.5M | $153.0M | $153.5M | $157.8M* |
-| **Free Cash Flow** | $1,127.7M* | $659.0M* | $421.4M* | $437.9M* | $525.3M* | $536.5M* |
+| **Depreciation and Amortization** | $163.5M | $164.5M | $161.9M | $148.2M | $147.5M | $142.1M* |
+| **Stock Based Compensation** | $45.8M | $42.0M | $41.1M | $22.2M | $26.9M | $27.8M* |
+| **Capital Expenditures** | $129.6M | $138.9M | $125.5M | $153.0M | $153.5M | $169.0M* |
+| **Free Cash Flow** | $1,127.7M* | $659.0M* | $421.4M* | $437.9M* | $525.3M* | $525.3M* |
 | **Cash Acquisitions** | $515.8M | $391.8M | $6.0M | $0 | $0 | `NR` |
 | **Debt Issued** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Debt Repaid** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Stock Issued** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Stock Buybacks** | $311.8M | $376.1M | $139.3M | $138.0M | $205.2M | $225.4M* |
-| **Dividends Paid** | $19.0M | $36.6M | $39.9M | $48.6M | $51.9M | $52.9M* |
+| **Stock Buybacks** | $311.8M | $376.1M | $139.3M | $138.0M | $205.2M | $354.8M* |
+| **Dividends Paid** | $19.0M | $36.6M | $39.9M | $48.6M | $51.9M | $53.4M* |
 
 ### Recent Discrete Quarters
 
-| Line Item | 2025-05-03 | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 |
+| Line Item | 2025-08-02 | 2025-11-01 | 2026-01-31 | 2026-05-02 | 2026-08-01 | 2026-10-31 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Operating Cash Flow** | -$175.3M | $86.3M* | $31.0M* | $736.8M* | -$144.7M | $71.2M* |
-| **Depreciation and Amortization** | $37.0M | $37.0M | $36.9M | $36.6M* | $34.7M | $35.1M |
-| **Stock Based Compensation** | $7.0M | $6.7M* | $7.2M* | $6.0M* | $7.5M | $10.0M* |
-| **Capital Expenditures** | $36.6M | $24.0M* | $32.5M* | $60.4M* | $24.5M | $40.4M* |
-| **Free Cash Flow** | -$211.9M* | $62.3M* | -$1.5M* | $676.4M* | -$169.2M* | $30.8M* |
+| **Operating Cash Flow** | $86.3M* | $31.0M* | $736.8M* | -$144.7M | $71.2M* | $31.0M* |
+| **Depreciation and Amortization** | $37.0M | $36.9M | $36.6M* | $34.7M | $35.1M | $35.7M |
+| **Stock Based Compensation** | $6.7M* | $7.2M* | $6.0M* | $7.5M | $10.0M* | $4.3M* |
+| **Capital Expenditures** | $24.0M* | $32.5M* | $60.4M* | $24.5M | $40.4M* | $43.7M* |
+| **Free Cash Flow** | $62.3M* | -$1.5M* | $676.4M* | -$169.2M* | $30.8M* | -$12.7M* |
 | **Cash Acquisitions** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Debt Issued** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Debt Repaid** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Stock Issued** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Stock Buybacks** | $117.4M | $32.3M* | $28.5M* | $27.0M* | $82.7M | $87.2M* |
-| **Dividends Paid** | $12.6M | $13.2M* | $13.1M* | $13.0M* | $13.0M | $13.8M* |
+| **Stock Buybacks** | $32.3M* | $28.5M* | $27.0M* | $82.7M | $87.2M* | $157.9M* |
+| **Dividends Paid** | $13.2M* | $13.1M* | $13.0M* | $13.0M | $13.8M* | $13.6M* |
 
 ---
 
@@ -574,41 +574,41 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **Revenue** | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
-| **Cost of Revenue** | 60.1% | 61.1% | 60.6% | 60.8% | 60.5% | 60.9% |
-| **Gross Profit** | 39.9% | 38.9% | 39.4% | 39.2% | 39.5% | 39.1% |
+| **Cost of Revenue** | 60.1% | 61.1% | 60.6% | 60.8% | 60.5% | 60.7% |
+| **Gross Profit** | 39.9% | 38.9% | 39.4% | 39.2% | 39.5% | 39.3% |
 | **Research and Development** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Selling General and Admin** | 28.5% | 28.2% | 30.6% | 31.7% | 31.9% | 31.5% |
 | **Operating Expenses** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Income** | 11.5% | 7.7% | 8.7% | 1.7% | 5.8% | 6.8% |
+| **Operating Income** | 11.5% | 7.7% | 8.7% | 1.7% | 5.8% | 7.2% |
 | **Interest Expense** | 0.2% | 0.2% | `NR` | `NR` | `NR` | `NR` |
-| **Pre Tax Income** | 11.3% | 5.8% | 8.9% | 1.9% | 5.8% | 6.8% |
-| **Income Tax Expense** | 1.5% | 1.0% | -2.4% | 0.9% | 1.5% | 1.6% |
-| **Net Income** | 9.8% | 4.8% | 11.3% | 0.9% | 4.3% | 5.2% |
+| **Pre Tax Income** | 11.3% | 5.8% | 8.9% | 1.9% | 5.8% | 7.2% |
+| **Income Tax Expense** | 1.5% | 1.0% | -2.4% | 0.9% | 1.5% | 1.5% |
+| **Net Income** | 9.8% | 4.8% | 11.3% | 0.9% | 4.3% | 5.7% |
 
 ### Common-Size Balance Sheet (`% of Total Assets`)
 
 | Line Item | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Cash and Equivalents** | 21.6% | 17.6% | 20.2% | 10.5% | 14.7% | 9.4% |
+| **Cash and Equivalents** | 21.6% | 17.6% | 20.2% | 10.5% | 14.7% | 6.1% |
 | **Short Term Investments** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
 | **Accounts Receivable** | 0.3% | 0.2% | `NR` | `NR` | `NR` | `NR` |
-| **Inventory** | 31.3% | 32.5% | 28.4% | 33.8% | 32.6% | 35.1% |
-| **Total Current Assets** | 56.7% | 53.0% | 51.9% | 47.4% | 50.8% | 48.6% |
-| **Property Plant and Equipment Net** | 8.8% | 8.9% | 7.3% | 8.8% | 8.4% | 8.8% |
+| **Inventory** | 31.3% | 32.5% | 28.4% | 33.8% | 32.6% | 38.4% |
+| **Total Current Assets** | 56.7% | 53.0% | 51.9% | 47.4% | 50.8% | 48.7% |
+| **Property Plant and Equipment Net** | 8.8% | 8.9% | 7.3% | 8.8% | 8.4% | 9.0% |
 | **Goodwill** | 7.4% | 11.4% | 11.1% | 8.4% | 7.2% | 7.8% |
 | **Intangible Assets Ex Goodwill** | 4.8% | 6.2% | 5.9% | 5.4% | 4.8% | 4.8% |
 | **Total Assets** | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
-| **Accounts Payable** | 13.7% | 13.3% | 10.8% | 13.4% | 13.0% | 10.8% |
-| **Deferred Revenue** | 5.2% | 5.6% | 5.3% | 6.3% | 6.3% | 6.7% |
+| **Accounts Payable** | 13.7% | 13.3% | 10.8% | 13.4% | 13.0% | 12.7% |
+| **Deferred Revenue** | 5.2% | 5.6% | 5.3% | 6.3% | 6.3% | 6.6% |
 | **Short Term Debt** | 0.0% | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Operating Lease Liability Current** | 4.6% | 4.4% | 3.8% | 4.9% | 4.8% | 5.1% |
-| **Total Current Liabilities** | 31.5% | 34.0% | 29.0% | 32.0% | 31.7% | 29.7% |
+| **Operating Lease Liability Current** | 4.6% | 4.4% | 3.8% | 4.9% | 4.8% | 4.9% |
+| **Total Current Liabilities** | 31.5% | 34.0% | 29.0% | 32.0% | 31.7% | 31.2% |
 | **Long Term Debt** | 2.2% | 2.2% | 0.0% | 0.0% | `NR` | `NR` |
 | **Operating Lease Liability Noncurrent** | 15.3% | 13.5% | 12.3% | 15.7% | 15.6% | 16.8% |
 | **Convertible Debt** | `NR` | `NR` | `NR` | `NR` | `NR` | `NR` |
-| **Total Liabilities** | 66.3% | 66.3% | 58.6% | 67.7% | 67.0% | 67.1% |
-| **Retained Earnings** | 43.8% | 47.5% | 56.3% | 65.4% | 67.0% | 72.3% |
-| **Total Equity** | 23.8% | 23.8% | 31.8% | 32.3% | 33.0% | 32.9% |
+| **Total Liabilities** | 66.3% | 66.3% | 58.6% | 67.7% | 67.0% | 69.3% |
+| **Retained Earnings** | 43.8% | 47.5% | 56.3% | 65.4% | 67.0% | 73.2% |
+| **Total Equity** | 23.8% | 23.8% | 31.8% | 32.3% | 33.0% | 30.7% |
 | **Total Liabilities and Equity** | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
 
 ---
@@ -619,24 +619,24 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Ratio / Metric | FY 2022 | FY 2023 | FY 2024 | FY 2025 | FY 2026 | TTM |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Gross Margin Pct** | 39.92% | 38.92% | 39.40% | 39.17% | 39.55% | 39.05% |
-| **Operating Margin Pct** | 11.54% | 7.71% | 8.67% | 1.65% | 5.77% | 6.84% |
-| **Net Margin Pct** | 9.84% | 4.80% | 11.30% | 0.91% | 4.32% | 5.19% |
-| **FCF Margin Pct** | 14.41% | 8.40% | 5.88% | 6.53% | 7.71% | 7.87% |
-| **Current Ratio** | 1.80x | 1.56x | 1.79x | 1.48x | 1.60x | 1.64x |
-| **Quick Ratio** | 0.81x | 0.60x | 0.81x | 0.42x | 0.57x | 0.46x |
-| **Cash Ratio** | 0.68x | 0.52x | 0.70x | 0.33x | 0.46x | 0.32x |
-| **Total Debt** | $1,452.2M | $1,330.3M | $1,096.0M | $1,179.9M | $1,217.3M | $1,224.4M |
-| **Net Debt** | $33.9M | $163.5M | -$282.7M | $575.9M | $342.5M | $697.6M |
-| **Debt to Equity** | 0.93x | 0.84x | 0.51x | 0.64x | 0.62x | 0.67x |
+| **Gross Margin Pct** | 39.92% | 38.92% | 39.40% | 39.17% | 39.55% | 39.34% |
+| **Operating Margin Pct** | 11.54% | 7.71% | 8.67% | 1.65% | 5.77% | 7.25% |
+| **Net Margin Pct** | 9.84% | 4.80% | 11.30% | 0.91% | 4.32% | 5.66% |
+| **FCF Margin Pct** | 14.41% | 8.40% | 5.88% | 6.53% | 7.71% | 7.76% |
+| **Current Ratio** | 1.80x | 1.56x | 1.79x | 1.48x | 1.60x | 1.56x |
+| **Quick Ratio** | 0.81x | 0.60x | 0.81x | 0.42x | 0.57x | 0.33x |
+| **Cash Ratio** | 0.68x | 0.52x | 0.70x | 0.33x | 0.46x | 0.20x |
+| **Total Debt** | $1,452.2M | $1,330.3M | $1,096.0M | $1,179.9M | $1,217.3M | $1,211.3M |
+| **Net Debt** | $33.9M | $163.5M | -$282.7M | $575.9M | $342.5M | $869.9M |
+| **Debt to Equity** | 0.93x | 0.84x | 0.51x | 0.64x | 0.62x | 0.71x |
 | **Interest Coverage** | 53.46x | 44.81x | `NR` | `NR` | `NR` | `NR` |
-| **Net Common Overhang Shares** | +13.13M | +11.48M | +9.50M | +1.20M | +1.53M | +982,757 |
-| **Net Common Overhang Pct** | 26.32% | 25.38% | 21.34% | 2.81% | 3.82% | 2.56% |
-| **ROE Pct** | 49.23% | 23.86% | 37.41% | 3.30% | 14.97% | 19.27% |
-| **ROCE Pct** | 20.06% | 13.83% | 12.85% | 2.84% | 9.67% | 11.87% |
-| **ROIC Pct** | 49.22% | 28.99% | 32.99% | 2.28% | 12.59% | 14.13% |
-| **Total Shareholder Return USD** | $330.8M | $412.7M | $179.2M | $186.6M | $257.1M | $278.3M |
-| **Shareholder Yield Pct** | 8.00% | 9.98% | 4.33% | 4.51% | 6.21% | 6.73% |
+| **Net Common Overhang Shares** | +13.13M | +11.48M | +9.50M | +1.20M | +1.53M | +1.08M |
+| **Net Common Overhang Pct** | 26.32% | 25.38% | 21.34% | 2.81% | 3.82% | 2.91% |
+| **ROE Pct** | 49.23% | 23.86% | 37.41% | 3.30% | 14.97% | 22.42% |
+| **ROCE Pct** | 20.06% | 13.83% | 12.85% | 2.84% | 9.67% | 12.81% |
+| **ROIC Pct** | 49.22% | 28.99% | 32.99% | 2.28% | 12.59% | 15.02% |
+| **Total Shareholder Return USD** | $330.8M | $412.7M | $179.2M | $186.6M | $257.1M | $408.2M |
+| **Shareholder Yield Pct** | 8.78% | 10.95% | 4.76% | 4.95% | 6.82% | 10.84% |
 
 ### 5-Year & 10-Year Return on Capital Consistency (`ROIC`, `ROCE`, `ROE`)
 
@@ -655,10 +655,10 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | Forensic Model | Score / Reading | Status / Threshold |
 | :--- | :--- | :--- |
 | **Piotroski F-Score (9-Point Quality)** | **8 / 9** | `8-9` Strong, `5-7` Neutral, `<=4` Weak |
-| **Altman Z-Score (Bankruptcy / Solvency)** | **3.40** (SAFE (> 2.99)) | `> 2.99` Safe, `1.81 - 2.99` Grey, `< 1.81` Distress |
+| **Altman Z-Score (Bankruptcy / Solvency)** | **3.33** (SAFE (> 2.99)) | `> 2.99` Safe, `1.81 - 2.99` Grey, `< 1.81` Distress |
 | **Beneish M-Score (Earnings Manipulation)** | `NR` | `<= -1.78` Clean, `> -1.78` Manipulation Risk |
-| **SBC / Operating Cash Flow Spread (TTM)** | `4.42%` | `< 10%` Disciplined, `> 20%` Aggressive Stock Handouts |
-| **Serial Acquirer Roll-Up Dilution Audit** | Clean (Organic / Disciplined Capital Allocation) | 5Y M&A = `28.8%` of 5Y FCF; Goodwill+Intang = `12.5%` of Assets |
+| **SBC / Operating Cash Flow Spread (TTM)** | `4.00%` | `< 10%` Disciplined, `> 20%` Aggressive Stock Handouts |
+| **Serial Acquirer Roll-Up Dilution Audit** | Clean (Organic / Disciplined Capital Allocation) | 5Y M&A = `28.8%` of 5Y FCF; Goodwill+Intang = `12.6%` of Assets |
 
 ---
 
@@ -668,19 +668,19 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | FCF / Price (`FCF/P`) | Earnings / Price (`E/P`) | Tangible Book / Price (`TBV/P`) | Sales / Price (`Sales/P`) | EBIT / EV (`EBIT/EV`) | FCF / EV (`FCF/EV`) |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| **12.97%** | **8.55%** | **27.43%** | **164.82%** | **9.65%** | **11.10%** |
+| **13.94%** | **10.17%** | **26.78%** | **179.79%** | **10.59%** | **11.33%** |
 
 ### Synthetic Deleveraging Calculator (Balance Sheet Debt Paydown Capacity)
 
 | Total Debt | Total Cash | Excess Cash Applied to Debt | Remaining Net Debt | Years of TTM FCF to Extinguish Net Debt | Est. Annual Interest Saved |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| $1,224.4M | $526.8M | $526.8M | **$697.6M** | **`1.3 yrs`** | `NR` |
+| $1,211.3M | $341.4M | $341.4M | **$869.9M** | **`1.66 yrs`** | `NR` |
 
 ### Reverse DCF & Zero-Growth Intrinsic Floor (`r = 10.0%`, `g_term = 2.5%`)
 
 | TTM Free Cash Flow | Current Enterprise Value | Implied 10Y FCF CAGR Priced In | Zero-Growth Intrinsic Share Price Floor |
 | ---: | ---: | ---: | ---: |
-| $536.5M | $4,834.7M | `-3.33%` | **`$141.60`** |
+| $525.3M | $4,637.2M | `-3.63%` | **`$138.08`** |
 
 ---
 
@@ -700,47 +700,47 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Statement | Canonical Field | Latest Period | Status | SEC XBRL Tag / Formula | Accession Number | Filed Date |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `income` | **Revenue** | `2026-08-01` (Q) | `FILED` | `us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Cost_of_Revenue** | `2026-08-01` (Q) | `FILED` | `us-gaap:CostOfGoodsAndServicesSold` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Gross_Profit** | `2026-08-01` (Q) | `FILED` | `us-gaap:GrossProfit` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Selling_General_and_Admin** | `2026-08-01` (Q) | `FILED` | `us-gaap:SellingGeneralAndAdministrativeExpense` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Operating_Income** | `2026-08-01` (Q) | `FILED` | `us-gaap:OperatingIncomeLoss` | `0000832988-26-000229` | `2026-09-09` |
+| `income` | **Revenue** | `2026-10-31` (Q) | `FILED` | `us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Cost_of_Revenue** | `2026-10-31` (Q) | `FILED` | `us-gaap:CostOfGoodsAndServicesSold` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Gross_Profit** | `2026-10-31` (Q) | `FILED` | `us-gaap:GrossProfit` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Selling_General_and_Admin** | `2026-10-31` (Q) | `FILED` | `us-gaap:SellingGeneralAndAdministrativeExpense` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Operating_Income** | `2026-10-31` (Q) | `FILED` | `us-gaap:OperatingIncomeLoss` | `0000832988-26-000291` | `2026-12-02` |
 | `income` | **Interest_Expense** | `2023-01-28` (Q) | `DERIVED` | `us-gaap:InterestExpense` | `0000832988-23-000032` | `2023-03-16` |
-| `income` | **Pre_Tax_Income** | `2026-08-01` (Q) | `FILED` | `us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Income_Tax_Expense** | `2026-08-01` (Q) | `FILED` | `us-gaap:IncomeTaxExpenseBenefit` | `0000832988-26-000229` | `2026-09-09` |
-| `income` | **Net_Income** | `2026-08-01` (Q) | `FILED` | `us-gaap:NetIncomeLoss` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Cash_and_Equivalents** | `2026-08-01` (I) | `FILED` | `us-gaap:CashAndCashEquivalentsAtCarryingValue` | `0000832988-26-000229` | `2026-09-09` |
+| `income` | **Pre_Tax_Income** | `2026-10-31` (Q) | `FILED` | `us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Income_Tax_Expense** | `2026-10-31` (Q) | `FILED` | `us-gaap:IncomeTaxExpenseBenefit` | `0000832988-26-000291` | `2026-12-02` |
+| `income` | **Net_Income** | `2026-10-31` (Q) | `FILED` | `us-gaap:NetIncomeLoss` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Cash_and_Equivalents** | `2026-10-31` (I) | `FILED` | `us-gaap:CashAndCashEquivalentsAtCarryingValue` | `0000832988-26-000291` | `2026-12-02` |
 | `balance` | **Accounts_Receivable** | `2023-01-28` (I) | `FILED` | `us-gaap:AccountsReceivableNetCurrent` | `0000832988-23-000032` | `2023-03-16` |
-| `balance` | **Inventory** | `2026-08-01` (I) | `FILED` | `us-gaap:InventoryNet` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Current_Assets** | `2026-08-01` (I) | `FILED` | `us-gaap:AssetsCurrent` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Property_Plant_and_Equipment_Net** | `2026-08-01` (I) | `FILED` | `us-gaap:PropertyPlantAndEquipmentNet` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Goodwill** | `2026-08-01` (I) | `FILED` | `us-gaap:Goodwill` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Intangible_Assets_Ex_Goodwill** | `2026-08-01` (I) | `FILED` | `us-gaap:IntangibleAssetsNetExcludingGoodwill` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Assets** | `2026-08-01` (I) | `FILED` | `us-gaap:Assets` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Accounts_Payable** | `2026-08-01` (I) | `FILED` | `us-gaap:AccountsPayableCurrent` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Deferred_Revenue** | `2026-08-01` (I) | `FILED` | `us-gaap:ContractWithCustomerLiabilityCurrent` | `0000832988-26-000229` | `2026-09-09` |
+| `balance` | **Inventory** | `2026-10-31` (I) | `FILED` | `us-gaap:InventoryNet` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Current_Assets** | `2026-10-31` (I) | `FILED` | `us-gaap:AssetsCurrent` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Property_Plant_and_Equipment_Net** | `2026-10-31` (I) | `FILED` | `us-gaap:PropertyPlantAndEquipmentNet` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Goodwill** | `2026-10-31` (I) | `FILED` | `us-gaap:Goodwill` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Intangible_Assets_Ex_Goodwill** | `2026-10-31` (I) | `FILED` | `us-gaap:IntangibleAssetsNetExcludingGoodwill` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Assets** | `2026-10-31` (I) | `FILED` | `us-gaap:Assets` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Accounts_Payable** | `2026-10-31` (I) | `FILED` | `us-gaap:AccountsPayableCurrent` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Deferred_Revenue** | `2026-10-31` (I) | `FILED` | `us-gaap:ContractWithCustomerLiabilityCurrent` | `0000832988-26-000291` | `2026-12-02` |
 | `balance` | **Short_Term_Debt** | `2022-10-29` (I) | `FILED` | `us-gaap:DebtCurrent` | `0000832988-22-000203` | `2022-12-06` |
-| `balance` | **Operating_Lease_Liability_Current** | `2026-08-01` (I) | `FILED` | `us-gaap:OperatingLeaseLiabilityCurrent` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Current_Liabilities** | `2026-08-01` (I) | `FILED` | `us-gaap:LiabilitiesCurrent` | `0000832988-26-000229` | `2026-09-09` |
+| `balance` | **Operating_Lease_Liability_Current** | `2026-10-31` (I) | `FILED` | `us-gaap:OperatingLeaseLiabilityCurrent` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Current_Liabilities** | `2026-10-31` (I) | `FILED` | `us-gaap:LiabilitiesCurrent` | `0000832988-26-000291` | `2026-12-02` |
 | `balance` | **Long_Term_Debt** | `2025-11-01` (I) | `FILED` | `us-gaap:LongTermDebtNoncurrent` | `0000832988-25-000236` | `2025-12-05` |
-| `balance` | **Operating_Lease_Liability_Noncurrent** | `2026-08-01` (I) | `FILED` | `us-gaap:OperatingLeaseLiabilityNoncurrent` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Liabilities** | `2026-08-01` (I) | `FILED` | `us-gaap:Liabilities` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Retained_Earnings** | `2026-08-01` (I) | `FILED` | `us-gaap:RetainedEarningsAccumulatedDeficit` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Equity** | `2026-08-01` (I) | `FILED` | `us-gaap:StockholdersEquity` | `0000832988-26-000229` | `2026-09-09` |
-| `balance` | **Total_Liabilities_and_Equity** | `2026-08-01` (I) | `FILED` | `us-gaap:LiabilitiesAndStockholdersEquity` | `0000832988-26-000229` | `2026-09-09` |
-| `shares` | **Cover_Page_Shares_Outstanding** | `2026-08-01` (I) | `FILED` | `dei:EntityCommonStockSharesOutstanding` | `0000832988-26-000229` | `2026-09-09` |
-| `shares` | **Diluted_Shares_Outstanding** | `2026-08-01` (Q) | `FILED` | `us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Operating_Cash_Flow** | `2026-08-01` (Q) | `DERIVED` | `us-gaap:NetCashProvidedByUsedInOperatingActivities` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Depreciation_and_Amortization** | `2026-08-01` (Q) | `FILED` | `us-gaap:DepreciationDepletionAndAmortization` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Stock_Based_Compensation** | `2026-08-01` (Q) | `DERIVED` | `us-gaap:ShareBasedCompensation` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Capital_Expenditures** | `2026-08-01` (Q) | `DERIVED` | `us-gaap:PaymentsToAcquirePropertyPlantAndEquipment` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Free_Cash_Flow** | `2026-08-01` (Q) | `DERIVED` | `DERIVED:Operating_Cash_Flow - Capital_Expenditures` | `0000832988-26-000229` | `2026-09-09` |
+| `balance` | **Operating_Lease_Liability_Noncurrent** | `2026-10-31` (I) | `FILED` | `us-gaap:OperatingLeaseLiabilityNoncurrent` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Liabilities** | `2026-10-31` (I) | `FILED` | `us-gaap:Liabilities` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Retained_Earnings** | `2026-10-31` (I) | `FILED` | `us-gaap:RetainedEarningsAccumulatedDeficit` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Equity** | `2026-10-31` (I) | `FILED` | `us-gaap:StockholdersEquity` | `0000832988-26-000291` | `2026-12-02` |
+| `balance` | **Total_Liabilities_and_Equity** | `2026-10-31` (I) | `FILED` | `us-gaap:LiabilitiesAndStockholdersEquity` | `0000832988-26-000291` | `2026-12-02` |
+| `shares` | **Cover_Page_Shares_Outstanding** | `2026-10-31` (I) | `FILED` | `dei:EntityCommonStockSharesOutstanding` | `0000832988-26-000291` | `2026-12-02` |
+| `shares` | **Diluted_Shares_Outstanding** | `2026-10-31` (Q) | `FILED` | `us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Operating_Cash_Flow** | `2026-10-31` (Q) | `DERIVED` | `us-gaap:NetCashProvidedByUsedInOperatingActivities` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Depreciation_and_Amortization** | `2026-10-31` (Q) | `FILED` | `us-gaap:DepreciationDepletionAndAmortization` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Stock_Based_Compensation** | `2026-10-31` (Q) | `DERIVED` | `us-gaap:ShareBasedCompensation` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Capital_Expenditures** | `2026-10-31` (Q) | `DERIVED` | `us-gaap:PaymentsToAcquirePropertyPlantAndEquipment` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Free_Cash_Flow** | `2026-10-31` (Q) | `DERIVED` | `DERIVED:Operating_Cash_Flow - Capital_Expenditures` | `0000832988-26-000291` | `2026-12-02` |
 | `cashflow` | **Cash_Acquisitions** | `2026-01-31` (FY) | `FILED` | `us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired` | `0000832988-26-000055` | `2026-03-19` |
 | `cashflow` | **Debt_Issued** | `2014-11-01` (Q) | `FILED` | `us-gaap:ProceedsFromIssuanceOfLongTermDebt` | `0001193125-14-435596` | `2014-12-08` |
 | `cashflow` | **Debt_Repaid** | `2014-11-01` (Q) | `FILED` | `us-gaap:RepaymentsOfLongTermDebt` | `0001193125-14-435596` | `2014-12-08` |
 | `cashflow` | **Stock_Issued** | `2018-05-05` (Q) | `FILED` | `us-gaap:ProceedsFromIssuanceOfCommonStock` | `0000832988-18-000004` | `2018-06-12` |
-| `cashflow` | **Stock_Buybacks** | `2026-08-01` (Q) | `DERIVED` | `us-gaap:PaymentsForRepurchaseOfCommonStock` | `0000832988-26-000229` | `2026-09-09` |
-| `cashflow` | **Dividends_Paid** | `2026-08-01` (Q) | `DERIVED` | `us-gaap:PaymentsOfDividendsCommonStock` | `0000832988-26-000229` | `2026-09-09` |
+| `cashflow` | **Stock_Buybacks** | `2026-10-31` (Q) | `DERIVED` | `us-gaap:PaymentsForRepurchaseOfCommonStock` | `0000832988-26-000291` | `2026-12-02` |
+| `cashflow` | **Dividends_Paid** | `2026-10-31` (Q) | `DERIVED` | `us-gaap:PaymentsOfDividendsCommonStock` | `0000832988-26-000291` | `2026-12-02` |
 
 </details>
 

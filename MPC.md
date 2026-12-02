@@ -4,8 +4,8 @@
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
-> **Generated:** `2026-12-01 21:44 UTC` | **CIK:** `0001510295` | **SIC:** `2911` | **Inc:** `DE` | **FYE:** `Dec 31`  
-> **Current Price:** `$380.99` | **Market Cap:** `$103.74B` | **Enterprise Value:** `$124.58B`  
+> **Generated:** `2026-12-02 14:40 UTC` | **CIK:** `0001510295` | **SIC:** `2911` | **Inc:** `DE` | **FYE:** `Dec 31`  
+> **Current Price:** `$381.05` | **Market Cap:** `$103.75B` | **Enterprise Value:** `$124.60B`  
 > **TTM Free Cash Flow Yield:** **`20.1%`**
 
 ---
@@ -18,9 +18,9 @@
 │                VERDICT: UNSUITABLE / INCOMPLETE FORENSIC MATH                │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ ASYMMETRIC PAYOFF PROFILE: 0.0x : 1.0 (Unfavorable Skew <1.0x)*              │
-│ • Downside to Tangible Book Floor:   -89.1% ($41.68 vs $380.99)*             │
-│ • Upside to Intrinsic Fair Value:    +0.0% ($380.99 Target 1)                │
-│ • Catalytic Convergence Target:      +0.0% ($380.99 Target 2)                │
+│ • Downside to Tangible Book Floor:   -89.1% ($41.68 vs $381.05)*             │
+│ • Upside to Intrinsic Fair Value:    +0.0% ($381.05 Target 1)                │
+│ • Catalytic Convergence Target:      +0.0% ($381.05 Target 2)                │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -79,9 +79,9 @@
 
 | Balance Sheet Metric | Per-Share Value | % of Share Price | Forensic Margin of Safety |
 | :--- | ---: | ---: | :--- |
-| **Current Market Price** | **$380.99** | `100.0%` | Baseline entry quote |
+| **Current Market Price** | **$381.05** | `100.0%` | Baseline entry quote |
 | **Net Cash Floor (Ex-Debt)** | **$-76.56/sh** | `-20.1%` | Net debt obligations exceed cash (`Cash $13.61B - Debt $34.45B = -$20.84B` across 272.3M sh) |
-| **Graham NCAV Floor** | **$-112.60/sh** | `-29.6%` | Negative net current asset value (`Curr. Assets $42.00B - Total Liab. $72.66B = -$30.66B`) |
+| **Graham NCAV Floor** | **$-112.60/sh** | `-29.5%` | Negative net current asset value (`Curr. Assets $42.00B - Total Liab. $72.66B = -$30.66B`) |
 | **Tangible Book Value** | **$41.68/sh** | `10.9%` | Tangible physical assets cover 10.9% of price (`Total Tangible Equity: $11.35B`) |
 | **Zero-Growth DCF Floor** | **$797.11** | `209.2%` | Intrinsic value assuming zero future earnings growth |
 | **5-Year Price Corridor** | **$59.96 – $493.98** | `96th %-tile` | ⚠️ Late Cycle / Momentum Zone (Top Quintile) |
@@ -128,10 +128,10 @@
 
 | Exit / Stop Parameter | Target Price & Upside | Deterministic Execution Rule |
 | :--- | :--- | :--- |
-| **Target 1 (Lock in Capital):** | **$380.99** (`+0.0%` upside) | No Target (Unsuitable / Pass) |
-| **Target 2 (Full Fair Value):** | **$380.99** (`+0.0%` upside) | No Target (Unsuitable / Pass) |
-| **Safety Stop Loss:** | **$380.99** | No Position (0.0% Allocation) |
-| **Catastrophic Stop Loss (Non-Negotiable):** | **$380.99** (-25.0% from VWAP $380.99) | Mandatory immediate liquidation overriding any delay for periodic filings. |
+| **Target 1 (Lock in Capital):** | **$381.05** (`+0.0%` upside) | No Target (Unsuitable / Pass) |
+| **Target 2 (Full Fair Value):** | **$381.05** (`+0.0%` upside) | No Target (Unsuitable / Pass) |
+| **Safety Stop Loss:** | **$381.05** | No Position (0.0% Allocation) |
+| **Catastrophic Stop Loss (Non-Negotiable):** | **$381.05** (-25.0% from VWAP $381.05) | Mandatory immediate liquidation overriding any delay for periodic filings. |
 | **Elevated Volume Exit Trigger:** | `≥ 2.5x – 3.0x ADDV` | N/A (No active position). |
 
 <details markdown="1">
@@ -319,7 +319,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Company & Ticker | Relative Scale | Market Cap | FCF Yield | Net Cash / Share | Piotroski F | Altman Z |
 | :--- | :---: | ---: | ---: | ---: | :---: | :---: |
-| **MPC** (Marathon Petroleum Corp) | `[Subject Firm]` | **$103.7B** | **20.1%** | **-$76.56** | **6/9** | **4.05 (Safe)** |
+| **MPC** (Marathon Petroleum Corp) | `[Subject Firm]` | **$103.8B** | **20.1%** | **-$76.56** | **6/9** | **4.05 (Safe)** |
 | **XOM** (ExxonMobil Holdings Corp) | `[Industry Leader: 6.2x larger]` | $645.2B | N/A | -$5.42 | N/A | N/A |
 | **CVX** (CHEVRON CORP) | `[Industry Leader: 4.0x larger]` | $414.7B | N/A | N/A | 6/9 | N/A |
 | **COP** (CONOCOPHILLIPS) | `[Direct Peer: ~1.5x]` | $159.7B | N/A | -$11.28 | 6/9 | N/A |
@@ -382,7 +382,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | Audit Vault Parameter | Specification |
 | :--- | :--- |
-| **Generated** | `2026-12-01 21:44 UTC` |
+| **Generated** | `2026-12-02 14:40 UTC` |
 | **TTM Window (4 Discrete Quarters)** | `2025-12-31 -> 2026-09-30` |
 | **Display Units** | USD in `$ Millions` (`$M`), Shares in `Millions` (`M`). Full unrounded precision is stored in `facts.csv` and `statements/*.csv`. |
 | **Cell Codes** | `*` = `DERIVED` (exact filing arithmetic: YTD subtraction, `Gross Profit`, `Free Cash Flow`, or 4Q `TTM` sum) \| `NR` = Not Reported in SEC XBRL \| `NA` = Mathematically Not Applicable. |
@@ -638,7 +638,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 | **ROCE Pct** | 6.37% | 30.72% | 22.05% | 11.71% | 12.90% | 29.77% |
 | **ROIC Pct** | 22.52% | 91.98% | 66.80% | 13.35% | 14.47% | 39.28% |
 | **Total Shareholder Return USD** | $6,032.0M | $12,958.0M | $12,771.0M | $10,318.0M | $4,604.0M | $8,450.0M |
-| **Shareholder Yield Pct** | 5.81% | 12.49% | 12.31% | 9.95% | 4.44% | 8.15% |
+| **Shareholder Yield Pct** | 5.81% | 12.49% | 12.31% | 9.94% | 4.44% | 8.14% |
 
 ### 5-Year & 10-Year Return on Capital Consistency (`ROIC`, `ROCE`, `ROE`)
 
@@ -682,7 +682,7 @@ Future monitoring will distinguish the issuer's own debt, documented customer ex
 
 | TTM Free Cash Flow | Current Enterprise Value | Implied 10Y FCF CAGR Priced In | Zero-Growth Intrinsic Share Price Floor |
 | ---: | ---: | ---: | ---: |
-| $20,842.0M | $124,581.8M | `-9.36%` | **`$797.11`** |
+| $20,842.0M | $124,598.2M | `-9.36%` | **`$797.11`** |
 
 ---
 
