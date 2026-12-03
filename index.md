@@ -76,7 +76,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [RR Report](RR.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [SBH Report](SBH.html) — *Aged >30D Snapshot | 2026-10-29*
 - [TTWO Report](TTWO.html) — *Quarantined Pass | 2026-11-22*
-- [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-02*
+- [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-03*
 - [ULS Report](ULS.html) — *Aged >30D Snapshot | 2026-10-29*
 
 </details>
