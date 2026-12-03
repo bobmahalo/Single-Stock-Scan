@@ -8,7 +8,7 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (40 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (41 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
 - [ACN Report](ACN.html)
 - [AKAM Report](AKAM.html)
@@ -47,6 +47,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [TDC Report](TDC.html)
 - [UEIC Report](UEIC.html)
 - [UPWK Report](UPWK.html)
+- [VSXY Report](VSXY.html)
 - [ZDGE Report](ZDGE.html)
 - [ZUMZ Report](ZUMZ.html)
 
