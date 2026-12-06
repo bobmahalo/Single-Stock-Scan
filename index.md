@@ -8,9 +8,10 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (41 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (38 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
 - [ACN Report](ACN.html)
+- [ADBE Report](ADBE.html)
 - [AKAM Report](AKAM.html)
 - [APTV Report](APTV.html)
 - [CAT Report](CAT.html)
@@ -30,13 +31,10 @@ Welcome to the central hub for all deep-dive stock scans.
 - [LEA Report](LEA.html)
 - [LOVE Report](LOVE.html)
 - [LRN Report](LRN.html)
-- [M Report](M.html)
 - [MPC Report](MPC.html)
-- [NKE Report](NKE.html)
 - [NVDA Report](NVDA.html)
 - [PYPL Report](PYPL.html)
 - [RSI Report](RSI.html)
-- [SCHW Report](SCHW.html)
 - [SIG Report](SIG.html)
 - [SND Report](SND.html)
 - [SNDK Report](SNDK.html)
@@ -48,13 +46,12 @@ Welcome to the central hub for all deep-dive stock scans.
 - [UEIC Report](UEIC.html)
 - [UPWK Report](UPWK.html)
 - [VSXY Report](VSXY.html)
-- [ZDGE Report](ZDGE.html)
 - [ZUMZ Report](ZUMZ.html)
 
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (21 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (25 Frozen Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
 
@@ -64,20 +61,24 @@ Welcome to the central hub for all deep-dive stock scans.
 - [CULP Report](CULP.html) — *Quarantined Pass | 2026-10-29*
 - [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-05*
 - [DXC Report](DXC.html) — *Quarantined Pass | 2026-11-15*
-- [GCO Report](GCO.html) — *Aged >30D Snapshot | 2026-10-29*
+- [GCO Report](GCO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [GLND Report](GLND.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [GME Report](GME.html) — *Aged >30D Snapshot | 2026-10-26*
 - [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
+- [M Report](M.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-05*
 - [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
+- [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
 - [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
 - [OKLO Report](OKLO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [PCRX Report](PCRX.html) — *Quarantined Pass | 2026-10-29*
 - [RR Report](RR.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [SBH Report](SBH.html) — *Aged >30D Snapshot | 2026-10-29*
+- [SCHW Report](SCHW.html) — *Aged >30D Snapshot | 2026-11-05*
 - [TTWO Report](TTWO.html) — *Quarantined Pass | 2026-11-22*
 - [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-03*
 - [ULS Report](ULS.html) — *Aged >30D Snapshot | 2026-10-29*
+- [ZDGE Report](ZDGE.html) — *Aged >30D Snapshot | 2026-11-05*
 
 </details>
