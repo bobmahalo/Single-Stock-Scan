@@ -8,18 +8,21 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (38 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (43 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
 - [ACN Report](ACN.html)
 - [ADBE Report](ADBE.html)
 - [AKAM Report](AKAM.html)
 - [APTV Report](APTV.html)
 - [CAT Report](CAT.html)
+- [CODA Report](CODA.html)
 - [COO Report](COO.html)
 - [CRMD Report](CRMD.html)
 - [CRON Report](CRON.html)
 - [CRTO Report](CRTO.html)
 - [CRWS Report](CRWS.html)
+- [CVV Report](CVV.html)
+- [DECK Report](DECK.html)
 - [DINO Report](DINO.html)
 - [DLTH Report](DLTH.html)
 - [EXE Report](EXE.html)
@@ -28,6 +31,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [HOG Report](HOG.html)
 - [INTU Report](INTU.html)
 - [IZEA Report](IZEA.html)
+- [KROS Report](KROS.html)
 - [LEA Report](LEA.html)
 - [LOVE Report](LOVE.html)
 - [LRN Report](LRN.html)
@@ -45,13 +49,14 @@ Welcome to the central hub for all deep-dive stock scans.
 - [TDC Report](TDC.html)
 - [UEIC Report](UEIC.html)
 - [UPWK Report](UPWK.html)
+- [VISN Report](VISN.html)
 - [VSXY Report](VSXY.html)
 - [ZUMZ Report](ZUMZ.html)
 
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (25 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (27 Frozen Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
 
@@ -66,9 +71,11 @@ Welcome to the central hub for all deep-dive stock scans.
 - [GME Report](GME.html) — *Aged >30D Snapshot | 2026-10-26*
 - [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
+- [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-07*
 - [M Report](M.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-05*
 - [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
+- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-07*
 - [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
 - [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
 - [OKLO Report](OKLO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
