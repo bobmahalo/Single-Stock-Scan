@@ -8,7 +8,7 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (43 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (41 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
 - [ACN Report](ACN.html)
 - [ADBE Report](ADBE.html)
@@ -36,7 +36,6 @@ Welcome to the central hub for all deep-dive stock scans.
 - [LOVE Report](LOVE.html)
 - [LRN Report](LRN.html)
 - [MPC Report](MPC.html)
-- [NVDA Report](NVDA.html)
 - [PYPL Report](PYPL.html)
 - [RSI Report](RSI.html)
 - [SIG Report](SIG.html)
@@ -51,12 +50,11 @@ Welcome to the central hub for all deep-dive stock scans.
 - [UPWK Report](UPWK.html)
 - [VISN Report](VISN.html)
 - [VSXY Report](VSXY.html)
-- [ZUMZ Report](ZUMZ.html)
 
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (27 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (29 Frozen Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
 
@@ -78,6 +76,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-08*
 - [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
 - [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
+- [NVDA Report](NVDA.html) — *Quarantined Pass | 2026-12-08*
 - [OKLO Report](OKLO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [PCRX Report](PCRX.html) — *Quarantined Pass | 2026-10-29*
 - [RR Report](RR.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
@@ -87,5 +86,6 @@ Welcome to the central hub for all deep-dive stock scans.
 - [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-03*
 - [ULS Report](ULS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [ZDGE Report](ZDGE.html) — *Aged >30D Snapshot | 2026-11-05*
+- [ZUMZ Report](ZUMZ.html) — *Aged >30D Snapshot | 2026-10-29*
 
 </details>
