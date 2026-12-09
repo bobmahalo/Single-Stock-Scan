@@ -69,11 +69,11 @@ Welcome to the central hub for all deep-dive stock scans.
 - [GME Report](GME.html) — *Aged >30D Snapshot | 2026-10-26*
 - [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
-- [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-08*
+- [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-09*
 - [M Report](M.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-05*
 - [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-08*
+- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-09*
 - [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
 - [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
 - [NVDA Report](NVDA.html) — *Quarantined Pass | 2026-12-08*
