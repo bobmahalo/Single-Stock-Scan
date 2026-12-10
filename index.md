@@ -73,7 +73,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [M Report](M.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-05*
 - [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-09*
+- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-10*
 - [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
 - [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
 - [NVDA Report](NVDA.html) — *Quarantined Pass | 2026-12-08*
