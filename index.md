@@ -8,7 +8,7 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (34 Live Operating & Portfolio Cards):
+### 🟢 Active Surveillance Roster (36 Live Operating & Portfolio Cards):
 - [AAPL Report](AAPL.html)
 - [ACN Report](ACN.html)
 - [ADBE Report](ADBE.html)
@@ -20,6 +20,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [CRON Report](CRON.html)
 - [CVV Report](CVV.html)
 - [DECK Report](DECK.html)
+- [DFIN Report](DFIN.html)
 - [DINO Report](DINO.html)
 - [EGAN Report](EGAN.html)
 - [EXE Report](EXE.html)
@@ -28,6 +29,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [INTU Report](INTU.html)
 - [LEA Report](LEA.html)
 - [LRN Report](LRN.html)
+- [M Report](M.html)
 - [MPC Report](MPC.html)
 - [OSUR Report](OSUR.html)
 - [PYPL Report](PYPL.html)
@@ -47,7 +49,7 @@ Welcome to the central hub for all deep-dive stock scans.
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (39 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (38 Frozen Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
 
@@ -72,7 +74,6 @@ Welcome to the central hub for all deep-dive stock scans.
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
 - [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-09*
 - [LOVE Report](LOVE.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [M Report](M.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-05*
 - [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
 - [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
 - [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-14*
