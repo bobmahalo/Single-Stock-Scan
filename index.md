@@ -70,7 +70,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
 - [HOG Report](HOG.html) — *Closed Lifecycle: TARGET_2_HIT | 2026-10-29*
 - [IZEA Report](IZEA.html) — *Quarantined Pass | 2026-10-29*
-- [KROS Report](KROS.html) — *Quarantined Pass | 2026-12-14*
+- [KROS Report](KROS.html) — *Quarantined Pass | 2026-12-15*
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
 - [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-09*
 - [LOVE Report](LOVE.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
