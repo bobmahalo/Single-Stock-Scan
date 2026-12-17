@@ -1,95 +1,94 @@
 # 🗂️ Antigravity: Single Stock Reports Directory
 Welcome to the central hub for all deep-dive stock scans.
 
-[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
-[🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
+[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
 > **🏛️ True Stock Ownership & Custody Education:** Holding shares in broker "Street Name" means you only hold a beneficial entitlement while Cede & Co. holds legal title. Learn how Direct Registration (DRS) protects your shares from broker insolvency and short-lending at **[WhyDRS.org](https://www.whydrs.org)** ([Advocacy](https://www.whydrs.org/advocacy) | [Free Resources](https://www.whydrs.org/free-resources)).
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Active Surveillance Roster (36 Live Operating & Portfolio Cards):
-- [AAPL Report](AAPL.html)
-- [ACN Report](ACN.html)
-- [ADBE Report](ADBE.html)
-- [AKAM Report](AKAM.html)
-- [APTV Report](APTV.html)
-- [CAT Report](CAT.html)
-- [CODA Report](CODA.html)
-- [COO Report](COO.html)
-- [CRON Report](CRON.html)
-- [CVV Report](CVV.html)
-- [DECK Report](DECK.html)
-- [DFIN Report](DFIN.html)
-- [DINO Report](DINO.html)
-- [EGAN Report](EGAN.html)
-- [EXE Report](EXE.html)
-- [GAP Report](GAP.html)
-- [GOOGL Report](GOOGL.html)
-- [INTU Report](INTU.html)
-- [LEA Report](LEA.html)
-- [LRN Report](LRN.html)
-- [M Report](M.html)
-- [MPC Report](MPC.html)
-- [OSUR Report](OSUR.html)
-- [PYPL Report](PYPL.html)
-- [RSI Report](RSI.html)
-- [SIG Report](SIG.html)
-- [SNDK Report](SNDK.html)
-- [SPB Report](SPB.html)
-- [STRA Report](STRA.html)
-- [STRT Report](STRT.html)
-- [TBCH Report](TBCH.html)
-- [TDC Report](TDC.html)
-- [UEIC Report](UEIC.html)
-- [UPWK Report](UPWK.html)
-- [VISN Report](VISN.html)
-- [VSXY Report](VSXY.html)
+### 🟢 Current Morning Briefing Roster (13 Active Screened Cards):
+- [ADBE Report](ADBE.html) — *Lane A*
+- [CODA Report](CODA.html) — *Lane A*
+- [CRUS Report](CRUS.html) — *Lane A*
+- [DECK Report](DECK.html) — *Lane A*
+- [DFIN Report](DFIN.html) — *Lane A*
+- [EGAN Report](EGAN.html) — *Lane A*
+- [INTU Report](INTU.html) — *Lane A*
+- [LRN Report](LRN.html) — *Lane A*
+- [M Report](M.html) — *Lane A*
+- [PYPL Report](PYPL.html) — *Lane A*
+- [SIG Report](SIG.html) — *Lane A*
+- [STRT Report](STRT.html) — *Lane A*
+- [UEIC Report](UEIC.html) — *Lane A*
 
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Cold Archive — Quarantined Passes & Closed / Aged (&gt;30D) Historical Snapshots (38 Frozen Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (61 Cards — Click to Expand)</b></summary>
 
-> **Lifecycle Policy:** Cards in the Cold Archive remain permanently accessible at their frozen snapshot date and are excluded from routine daily batch refreshes until they re-qualify on a Stage 1 convergence screen or are explicitly re-queried.
+> **Lifecycle Policy:** Any ticker no longer appearing on the current Daily Morning Briefing (along with quarantined passes and ad-hoc manual scans) is automatically tucked into this archive drawer. Every card remains permanently live and clickable at its direct URL, and automatically returns to the top Active view if it re-qualifies on a future Morning Briefing.
 
-- [ALMS Report](ALMS.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-25*
+- [AAPL Report](AAPL.html) — *Off Current Briefing | 2026-11-22*
+- [ACN Report](ACN.html) — *Off Current Briefing | 2026-12-04*
+- [AKAM Report](AKAM.html) — *Off Current Briefing | 2026-11-22*
+- [ALMS Report](ALMS.html) — *Quarantined Pass | 2026-11-22*
+- [APTV Report](APTV.html) — *Off Current Briefing | 2026-12-04*
 - [ATER Report](ATER.html) — *Quarantined Pass | 2026-12-12*
-- [BB Report](BB.html) — *Aged >30D Snapshot | 2026-10-29*
-- [CRMD Report](CRMD.html) — *Quarantined Pass | 2026-11-07*
-- [CRTO Report](CRTO.html) — *Aged >30D Snapshot | 2026-11-07*
-- [CRUS Report](CRUS.html) — *Aged >30D Snapshot | 2026-10-29*
-- [CRWS Report](CRWS.html) — *Aged >30D Snapshot | 2026-10-29*
-- [CULP Report](CULP.html) — *Quarantined Pass | 2026-10-29*
-- [DLTH Report](DLTH.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
-- [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-05*
-- [DXC Report](DXC.html) — *Quarantined Pass | 2026-11-15*
-- [GCO Report](GCO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [GLND Report](GLND.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [GME Report](GME.html) — *Aged >30D Snapshot | 2026-10-26*
-- [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-15*
-- [HOG Report](HOG.html) — *Closed Lifecycle: TARGET_2_HIT | 2026-10-29*
-- [IZEA Report](IZEA.html) — *Quarantined Pass | 2026-10-29*
+- [BB Report](BB.html) — *Off Current Briefing | 2026-11-22*
+- [CAT Report](CAT.html) — *Off Current Briefing | 2026-11-22*
+- [COO Report](COO.html) — *Off Current Briefing | 2026-12-04*
+- [CRMD Report](CRMD.html) — *Quarantined Pass | 2026-11-29*
+- [CRON Report](CRON.html) — *Off Current Briefing | 2026-12-15*
+- [CRTO Report](CRTO.html) — *Off Current Briefing | 2026-12-07*
+- [CRWS Report](CRWS.html) — *Off Current Briefing | 2026-11-22*
+- [CULP Report](CULP.html) — *Quarantined Pass | 2026-11-22*
+- [CVV Report](CVV.html) — *Off Current Briefing | 2026-12-15*
+- [DINO Report](DINO.html) — *Off Current Briefing | 2026-12-04*
+- [DLTH Report](DLTH.html) — *Quarantined Pass | 2026-11-30*
+- [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-22*
+- [DXC Report](DXC.html) — *Quarantined Pass | 2026-11-22*
+- [EXE Report](EXE.html) — *Off Current Briefing | 2026-12-04*
+- [GAP Report](GAP.html) — *Off Current Briefing | 2026-12-04*
+- [GCO Report](GCO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-30*
+- [GLND Report](GLND.html) — *Quarantined Pass | 2026-11-22*
+- [GME Report](GME.html) — *Off Current Briefing | 2026-12-11*
+- [GOOGL Report](GOOGL.html) — *Off Current Briefing | 2026-11-22*
+- [GROW Report](GROW.html) — *Quarantined Pass | 2026-11-22*
+- [HOG Report](HOG.html) — *Closed Lifecycle: TARGET_2_HIT | 2026-12-04*
+- [IZEA Report](IZEA.html) — *Quarantined Pass | 2026-11-22*
 - [KROS Report](KROS.html) — *Quarantined Pass | 2026-12-15*
-- [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-05*
+- [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-22*
 - [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-09*
-- [LOVE Report](LOVE.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [MMS Report](MMS.html) — *Aged >30D Snapshot | 2026-10-29*
-- [MU Report](MU.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-14*
-- [NKE Report](NKE.html) — *Aged >30D Snapshot | 2026-11-05*
-- [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-10-29*
+- [LEA Report](LEA.html) — *Off Current Briefing | 2026-12-04*
+- [LOVE Report](LOVE.html) — *Closed Lifecycle: STOPPED_OUT | 2026-12-04*
+- [MMS Report](MMS.html) — *Off Current Briefing | 2026-11-22*
+- [MPC Report](MPC.html) — *Off Current Briefing | 2026-12-04*
+- [MU Report](MU.html) — *Quarantined Pass | 2026-11-22*
+- [MXCT Report](MXCT.html) — *Quarantined Pass | 2026-12-15*
+- [NKE Report](NKE.html) — *Off Current Briefing | 2026-11-22*
+- [NRDS Report](NRDS.html) — *Closed Lifecycle: CATASTROPHIC_STOP | 2026-11-22*
 - [NVDA Report](NVDA.html) — *Quarantined Pass | 2026-12-08*
-- [OKLO Report](OKLO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [PCRX Report](PCRX.html) — *Quarantined Pass | 2026-10-29*
-- [RR Report](RR.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
-- [SBH Report](SBH.html) — *Aged >30D Snapshot | 2026-10-29*
-- [SCHW Report](SCHW.html) — *Aged >30D Snapshot | 2026-11-05*
-- [SND Report](SND.html) — *Aged >30D Snapshot | 2026-10-29*
+- [OKLO Report](OKLO.html) — *Quarantined Pass | 2026-11-22*
+- [OSUR Report](OSUR.html) — *Off Current Briefing | 2026-12-15*
+- [PCRX Report](PCRX.html) — *Quarantined Pass | 2026-11-22*
+- [RR Report](RR.html) — *Quarantined Pass | 2026-11-22*
+- [RSI Report](RSI.html) — *Off Current Briefing | 2026-12-04*
+- [SBH Report](SBH.html) — *Off Current Briefing | 2026-11-22*
+- [SCHW Report](SCHW.html) — *Off Current Briefing | 2026-11-22*
+- [SND Report](SND.html) — *Off Current Briefing | 2026-11-30*
+- [SNDK Report](SNDK.html) — *Off Current Briefing | 2026-12-15*
+- [SPB Report](SPB.html) — *Off Current Briefing | 2026-12-04*
+- [STRA Report](STRA.html) — *Off Current Briefing | 2026-12-04*
+- [TBCH Report](TBCH.html) — *Off Current Briefing | 2026-12-04*
+- [TDC Report](TDC.html) — *Off Current Briefing | 2026-12-04*
 - [TTWO Report](TTWO.html) — *Quarantined Pass | 2026-11-22*
 - [UFI Report](UFI.html) — *Quarantined Pass | 2026-12-03*
-- [ULS Report](ULS.html) — *Aged >30D Snapshot | 2026-10-29*
-- [ZDGE Report](ZDGE.html) — *Aged >30D Snapshot | 2026-11-05*
-- [ZUMZ Report](ZUMZ.html) — *Closed Lifecycle: STOPPED_OUT | 2026-10-29*
+- [ULS Report](ULS.html) — *Off Current Briefing | 2026-11-22*
+- [UPWK Report](UPWK.html) — *Off Current Briefing | 2026-12-04*
+- [VISN Report](VISN.html) — *Off Current Briefing | 2026-12-11*
+- [VSXY Report](VSXY.html) — *Off Current Briefing | 2026-12-03*
+- [ZDGE Report](ZDGE.html) — *Off Current Briefing | 2026-11-22*
+- [ZUMZ Report](ZUMZ.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-29*
 
 </details>
