@@ -7,20 +7,30 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Current Morning Briefing Roster (13 Active Screened Cards):
+### 🟢 Current Morning Briefing Roster (23 Active Screened Cards):
 - [ADBE Report](ADBE.html) — *Lane A*
+- [BKNG Report](BKNG.html) — *Lane B*
+- [CMI Report](CMI.html) — *Lane B*
 - [CODA Report](CODA.html) — *Lane A*
 - [CRUS Report](CRUS.html) — *Lane A*
+- [CTSH Report](CTSH.html) — *Lane B*
 - [DECK Report](DECK.html) — *Lane A*
+- [DELL Report](DELL.html) — *Lane B*
 - [DFIN Report](DFIN.html) — *Lane A*
 - [EGAN Report](EGAN.html) — *Lane A*
+- [FIX Report](FIX.html) — *Lane B*
 - [INTU Report](INTU.html) — *Lane A*
+- [LII Report](LII.html) — *Lane B*
 - [LRN Report](LRN.html) — *Lane A*
 - [M Report](M.html) — *Lane A*
+- [NXT Report](NXT.html) — *Lane B*
+- [ON Report](ON.html) — *Lane B*
 - [PYPL Report](PYPL.html) — *Lane A*
 - [SIG Report](SIG.html) — *Lane A*
 - [STRT Report](STRT.html) — *Lane A*
 - [UEIC Report](UEIC.html) — *Lane A*
+- [VRT Report](VRT.html) — *Lane B*
+- [WSO Report](WSO.html) — *Lane B*
 
 ---
 
