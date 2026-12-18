@@ -15,7 +15,6 @@ Welcome to the central hub for all deep-dive stock scans.
 - [CRUS Report](CRUS.html) — *Lane A*
 - [CTSH Report](CTSH.html) — *Lane B*
 - [DECK Report](DECK.html) — *Lane A*
-- [DELL Report](DELL.html) — *Lane B*
 - [DFIN Report](DFIN.html) — *Lane A*
 - [EGAN Report](EGAN.html) — *Lane A*
 - [FIX Report](FIX.html) — *Lane B*
@@ -28,6 +27,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [PYPL Report](PYPL.html) — *Lane A*
 - [SIG Report](SIG.html) — *Lane A*
 - [STRT Report](STRT.html) — *Lane A*
+- [TPR Report](TPR.html) — *Lane B*
 - [UEIC Report](UEIC.html) — *Lane A*
 - [VRT Report](VRT.html) — *Lane B*
 - [WSO Report](WSO.html) — *Lane B*
@@ -35,7 +35,7 @@ Welcome to the central hub for all deep-dive stock scans.
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (61 Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (62 Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Any ticker no longer appearing on the current Daily Morning Briefing (along with quarantined passes and ad-hoc manual scans) is automatically tucked into this archive drawer. Every card remains permanently live and clickable at its direct URL, and automatically returns to the top Active view if it re-qualifies on a future Morning Briefing.
 
@@ -54,6 +54,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [CRWS Report](CRWS.html) — *Off Current Briefing | 2026-11-22*
 - [CULP Report](CULP.html) — *Quarantined Pass | 2026-11-22*
 - [CVV Report](CVV.html) — *Off Current Briefing | 2026-12-15*
+- [DELL Report](DELL.html) — *Off Current Briefing | 2026-12-17*
 - [DINO Report](DINO.html) — *Off Current Briefing | 2026-12-04*
 - [DLTH Report](DLTH.html) — *Quarantined Pass | 2026-11-30*
 - [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-22*
