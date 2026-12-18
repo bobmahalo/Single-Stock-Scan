@@ -35,7 +35,7 @@ Welcome to the central hub for all deep-dive stock scans.
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (62 Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (63 Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Any ticker no longer appearing on the current Daily Morning Briefing (along with quarantined passes and ad-hoc manual scans) is automatically tucked into this archive drawer. Every card remains permanently live and clickable at its direct URL, and automatically returns to the top Active view if it re-qualifies on a future Morning Briefing.
 
@@ -59,6 +59,7 @@ Welcome to the central hub for all deep-dive stock scans.
 - [DLTH Report](DLTH.html) — *Quarantined Pass | 2026-11-30*
 - [DOW Report](DOW.html) — *Quarantined Pass | 2026-11-22*
 - [DXC Report](DXC.html) — *Quarantined Pass | 2026-11-22*
+- [EBAY Report](EBAY.html) — *Off Current Briefing | 2026-12-18*
 - [EXE Report](EXE.html) — *Off Current Briefing | 2026-12-04*
 - [GAP Report](GAP.html) — *Off Current Briefing | 2026-12-04*
 - [GCO Report](GCO.html) — *Closed Lifecycle: STOPPED_OUT | 2026-11-30*
