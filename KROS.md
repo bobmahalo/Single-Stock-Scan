@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`KROS` · As-Of `2026-12-11`)
+
+![KROS 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/KROS.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on KROS's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-11`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `KROS` Came From):** Across the past `260` weeks (`$8.98`–`$73.00` range), `KROS` sits at **`$12.28`** (`-83.2%` from its 5Y peak), trading below its `100W SMA` (`$13.35`, `-8.0%`). Heaviest multi-year volume (`POC`) traded near `$14.70`. Major multi-year zones: weekly `R1` ceiling `$14.73`–`$15.40` (`+22.7%`); weekly `S1` floor `$10.22`–`$10.60` (`-15.2%`).
+- **Bottom Panel — 9-Month Daily (What `KROS` Has Been Doing):** Over the past `68` trading days, `KROS` is trading above `50D SMA` (`$11.49`, `+6.9%`). It sits at **`26%`** of its 52-week span (lower half; `50%` midpoint at `$15.37`). Near-term shelves: overhead `R1` ceiling `$13.99`–`$14.49` (`+16.0%`); nearest `S1` floor `$10.54`–`$11.31` (`-11.1%`). Volume read: 9M `POC` at `$11.31`; `1` daily `≥ 3×` climax spike(s) (latest `2026-11-12` at `3.9×` avg vol heavy-volume up-bar). Catalyst: **`ER: 82d`** (`2027-03-03`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

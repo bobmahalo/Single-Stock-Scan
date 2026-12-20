@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`AAPL` · As-Of `2026-09-03`)
+
+![AAPL 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/AAPL.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on AAPL's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-09-03`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `AAPL` Came From):** Across the past `251` weeks (`$124.17`–`$344.57` range), `AAPL` sits at **`$328.21`** (`-4.7%` from its 5Y peak), trading above its `100W SMA` (`$251.62`, `+30.4%`). Heaviest multi-year volume (`POC`) traded near `$175.33`. Major multi-year zones: weekly `R1` ceiling `$338.92`–`$350.22` (`+5.0%`); weekly `S1` floor `$213.92`–`$221.24` (`-33.7%`); deeper `S2` floor `$176.76`–`$182.66` (`-45.2%`).
+- **Bottom Panel — 9-Month Daily (What `AAPL` Has Been Doing):** It sits at **`86%`** of its 52-week span (upper half; `50%` midpoint at `$285.26`). Near-term shelves: no overhead `R1` ceiling inside the 9M window; nearest `S1` floor `$300.57`–`$308.57` (`-7.2%`). Volume read: 9M `POC` at `$306.00`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

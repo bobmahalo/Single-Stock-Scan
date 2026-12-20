@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`OKLO` · As-Of `2026-12-18`)
+
+![OKLO 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/OKLO.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on OKLO's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `OKLO` Came From):** Across the past `260` weeks (`$5.35`–`$193.84` range), `OKLO` sits at **`$21.89`** (`-88.7%` from its 5Y peak), trading below its `100W SMA` (`$59.18`, `-63.0%`). Heaviest multi-year volume (`POC`) traded near `$22.18`. Major multi-year zones: weekly `R1` ceiling `$27.61`–`$28.63` (`+28.5%`); weekly `S1` floor `$9.60`–`$10.57` (`-53.9%`); deeper `S2` floor `$6.93`–`$7.18` (`-67.8%`).
+- **Bottom Panel — 9-Month Daily (What `OKLO` Has Been Doing):** Over the past `99` trading days, `OKLO` is trading below `50D SMA` (`$23.62`, `-7.3%`). It sits at **`5%`** of its 52-week span (lower half; `50%` midpoint at `$66.50`). Near-term shelves: overhead `R1` ceiling `$39.27`–`$41.29` (`+84.0%`); nearest `S1` floor `$20.62`–`$21.37` (`-4.1%`); deeper `S2` floor `$18.20`–`$18.87` (`-15.3%`, ~`11%` gap beneath `S1`). Volume read: 9M `POC` at `$40.19`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

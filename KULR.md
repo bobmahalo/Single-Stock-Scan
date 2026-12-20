@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`KULR` · As-Of `2026-12-18`)
+
+![KULR 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/KULR.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on KULR's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `KULR` Came From):** Across the past `260` weeks (`$0.80`–`$43.92` range), `KULR` sits at **`$1.35`** (`-96.9%` from its 5Y peak), trading below its `100W SMA` (`$5.19`, `-74.0%`). Heaviest multi-year volume (`POC`) traded near `$3.11`. Major multi-year zones: weekly `R1` ceiling `$2.66`–`$2.75` (`+100.4%`); weekly `S1` floor `$1.02`–`$1.06` (`-23.0%`).
+- **Bottom Panel — 9-Month Daily (What `KULR` Has Been Doing):** Over the past `99` trading days, `KULR` is trading below `50D SMA` (`$1.59`, `-15.3%`). It sits at **`5%`** of its 52-week span (lower half; `50%` midpoint at `$3.29`). Near-term shelves: overhead `R1` ceiling `$1.64`–`$1.75` (`+25.4%`); nearest `S1` floor `$1.13`–`$1.17` (`-14.8%`). Volume read: 9M `POC` at `$2.58`; `2` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `4.9×` avg vol panic down-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

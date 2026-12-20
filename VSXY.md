@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`VSXY` · As-Of `2026-12-18`)
+
+![VSXY 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/VSXY.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on VSXY's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `VSXY` Came From):** Across the past `260` weeks (`$13.62`–`$116.32` range), `VSXY` sits at **`$80.54`** (`-30.8%` from its 5Y peak), trading above its `100W SMA` (`$50.06`, `+60.9%`). Heaviest multi-year volume (`POC`) traded near `$19.12`. Major multi-year zones: weekly `R1` ceiling `$86.98`–`$90.16` (`+10.0%`); weekly `S1` floor `$40.90`–`$44.26` (`-47.1%`); deeper `S2` floor `$20.63`–`$21.39` (`-73.9%`).
+- **Bottom Panel — 9-Month Daily (What `VSXY` Has Been Doing):** Over the past `103` trading days, `VSXY` is trading below `50D SMA` (`$92.55`, `-13.0%`). It sits at **`52%`** of its 52-week span (upper half; `50%` midpoint at `$79.15`). Near-term shelves: overhead `R1` ceiling `$87.87`–`$94.23` (`+13.1%`); nearest `S1` floor `$75.54`–`$78.18` (`-4.6%`). Volume read: 9M `POC` at `$89.71`; `2` daily `≥ 3×` climax spike(s) (latest `2026-12-03` at `8.4×` avg vol panic down-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

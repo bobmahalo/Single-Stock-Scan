@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`CRON` · As-Of `2026-12-18`)
+
+![CRON 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/CRON.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on CRON's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `CRON` Came From):** Across the past `260` weeks (`$1.60`–`$4.31` range), `CRON` sits at **`$2.94`** (`-31.8%` from its 5Y peak), trading above its `100W SMA` (`$2.55`, `+15.1%`). Heaviest multi-year volume (`POC`) traded near `$2.04`. Major multi-year zones: weekly `R1` ceiling `$2.99`–`$3.46` (`+9.7%`); weekly `S1` floor `$2.65`–`$2.82` (`-7.0%`); deeper `S2` floor `$2.04`–`$2.21` (`-27.8%`).
+- **Bottom Panel — 9-Month Daily (What `CRON` Has Been Doing):** Over the past `99` trading days, `CRON` is trading below `50D SMA` (`$3.25`, `-9.5%`). It sits at **`37%`** of its 52-week span (lower half; `50%` midpoint at `$3.15`). Near-term shelves: overhead `R1` ceiling `$3.25`–`$3.31` (`+11.6%`); no established lower daily floor inside the 9M window. Volume read: 9M `POC` at `$3.23`; `1` daily `≥ 3×` climax spike(s) (latest `2026-11-05` at `4.4×` avg vol heavy-volume up-bar). Catalyst: **`ER: 69d`** (`2027-02-25`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

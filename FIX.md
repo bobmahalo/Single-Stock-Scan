@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`FIX` · As-Of `2026-12-18`)
+
+![FIX 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/FIX.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on FIX's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `FIX` Came From):** Across the past `260` weeks (`$74.14`–`$2073.99` range), `FIX` sits at **`$1217.38`** (`-41.3%` from its 5Y peak), trading above its `100W SMA` (`$1070.73`, `+13.7%`). Heaviest multi-year volume (`POC`) traded near `$324.12`. Major multi-year zones: weekly `R1` ceiling `$1473.00`–`$1527.00` (`+23.2%`); weekly `S1` floor `$928.00`–`$962.02` (`-22.4%`); deeper `S2` floor `$318.29`–`$329.96` (`-73.4%`).
+- **Bottom Panel — 9-Month Daily (What `FIX` Has Been Doing):** Over the past `190` trading days, `FIX` is trading below `200D SMA` (`$1582.21`, `-23.1%`) and below `50D SMA` (`$1222.84`, `-0.4%`). It sits at **`27%`** of its 52-week span (lower half; `50%` midpoint at `$1485.09`). Near-term shelves: overhead `R1` ceiling `$1673.65`–`$1748.32` (`+40.5%`); nearest `S1` floor `$1098.09`–`$1131.71` (`-8.4%`). Volume read: 9M `POC` at `$1748.32`; `1` daily `≥ 3×` climax spike(s) (latest `2026-10-23` at `3.4×` avg vol panic down-bar, followed by a lighter-volume retest on `2026-11-18`). Catalyst: **`ER: 62d`** (`2027-02-18`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

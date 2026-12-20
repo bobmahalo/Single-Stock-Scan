@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`TTWO` · As-Of `2026-12-18`)
+
+![TTWO 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/TTWO.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on TTWO's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `TTWO` Came From):** Across the past `260` weeks (`$90.00`–`$265.94` range), `TTWO` sits at **`$210.01`** (`-21.0%` from its 5Y peak), trading below its `100W SMA` (`$224.97`, `-6.6%`). Heaviest multi-year volume (`POC`) traded near `$155.98`. Major multi-year zones: weekly `R1` ceiling `$217.48`–`$225.45` (`+5.5%`); weekly `S1` floor `$202.29`–`$208.33` (`-2.2%`); deeper `S2` floor `$146.46`–`$156.66` (`-27.8%`).
+- **Bottom Panel — 9-Month Daily (What `TTWO` Has Been Doing):** Over the past `190` trading days, `TTWO` is trading below `200D SMA` (`$220.37`, `-4.7%`) and below `50D SMA` (`$214.33`, `-2.0%`). It sits at **`32%`** of its 52-week span (lower half; `50%` midpoint at `$224.90`). Near-term shelves: overhead `R1` ceiling `$215.66`–`$231.02` (`+6.3%`); nearest `S1` floor `$196.30`–`$206.72` (`-4.0%`). Volume read: 9M `POC` at `$210.69`; `2` daily `≥ 3×` climax spike(s) (latest `2026-11-18` at `3.2×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

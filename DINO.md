@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`DINO` · As-Of `2026-12-18`)
+
+![DINO 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/DINO.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on DINO's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `DINO` Came From):** Across the past `260` weeks (`$24.66`–`$129.37` range), `DINO` sits at **`$86.88`** (`-32.8%` from its 5Y peak), trading above its `100W SMA` (`$61.02`, `+42.4%`). Heaviest multi-year volume (`POC`) traded near `$52.71`. Major multi-year zones: weekly `R1` ceiling `$127.04`–`$131.70` (`+48.9%`); weekly `S1` floor `$53.55`–`$55.52` (`-37.2%`); deeper `S2` floor `$41.23`–`$45.71` (`-50.0%`).
+- **Bottom Panel — 9-Month Daily (What `DINO` Has Been Doing):** Over the past `99` trading days, `DINO` is trading below `50D SMA` (`$101.84`, `-14.7%`). It sits at **`49%`** of its 52-week span (lower half; `50%` midpoint at `$87.54`). Near-term shelves: overhead `R1` ceiling `$91.41`–`$93.75` (`+6.6%`); nearest `S1` floor `$80.50`–`$83.98` (`-5.3%`). Volume read: 9M `POC` at `$87.95`; `1` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `5.4×` avg vol heavy-volume up-bar). Catalyst: **`ER: 61d`** (`2027-02-17`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

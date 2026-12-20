@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`LII` · As-Of `2026-12-18`)
+
+![LII 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/LII.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on LII's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `LII` Came From):** Across the past `260` weeks (`$182.85`–`$689.44` range), `LII` sits at **`$345.82`** (`-49.8%` from its 5Y peak), trading below its `100W SMA` (`$506.59`, `-31.7%`). Heaviest multi-year volume (`POC`) traded near `$246.17`. Major multi-year zones: weekly `R1` ceiling `$501.72`–`$551.50` (`+52.3%`); weekly `S1` floor `$322.00`–`$334.53` (`-5.1%`); deeper `S2` floor `$255.22`–`$271.51` (`-23.8%`).
+- **Bottom Panel — 9-Month Daily (What `LII` Has Been Doing):** Over the past `190` trading days, `LII` is trading below `200D SMA` (`$440.79`, `-21.5%`) and below `50D SMA` (`$352.39`, `-1.9%`). It sits at **`9%`** of its 52-week span (lower half; `50%` midpoint at `$454.63`). Near-term shelves: overhead `R1` ceiling `$353.61`–`$371.83` (`+4.9%`); nearest `S1` floor `$322.00`–`$341.54` (`-4.1%`). Volume read: 9M `POC` at `$347.51`; `3` daily `≥ 3×` climax spike(s) (latest `2026-11-30` at `5.4×` avg vol panic down-bar). Catalyst: **`ER: 47d`** (`2027-02-03`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

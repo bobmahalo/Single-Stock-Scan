@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`PYPL` · As-Of `2026-12-18`)
+
+![PYPL 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/PYPL.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on PYPL's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `PYPL` Came From):** Across the past `260` weeks (`$38.46`–`$196.10` range), `PYPL` sits at **`$55.37`** (`-71.8%` from its 5Y peak), trading below its `100W SMA` (`$60.08`, `-7.8%`). Heaviest multi-year volume (`POC`) traded near `$58.17`. Major multi-year zones: weekly `R1` ceiling `$60.87`–`$68.30` (`+16.6%`); weekly `S1` floor `$49.96`–`$53.10` (`-6.9%`); deeper `S2` floor `$38.46`–`$40.20` (`-29.0%`).
+- **Bottom Panel — 9-Month Daily (What `PYPL` Has Been Doing):** Over the past `190` trading days, `PYPL` is trading above `200D SMA` (`$51.67`, `+7.2%`) and below `50D SMA` (`$57.09`, `-3.0%`). It sits at **`70%`** of its 52-week span (upper half; `50%` midpoint at `$50.59`). Near-term shelves: overhead `R1` ceiling `$56.76`–`$59.47` (`+5.0%`); nearest `S1` floor `$53.87`–`$54.81` (`-1.9%`); deeper `S2` floor `$44.13`–`$44.91` (`-19.6%`, ~`18%` gap beneath `S1`). Volume read: 9M `POC` at `$44.97`; `3` daily `≥ 3×` climax spike(s) (latest `2026-08-28` at `3.7×` avg vol panic down-bar, followed by a lighter-volume retest on `2026-09-10`). Catalyst: **`ER: 46d`** (`2027-02-02`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

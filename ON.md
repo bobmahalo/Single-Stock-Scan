@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`ON` · As-Of `2026-12-18`)
+
+![ON 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/ON.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on ON's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `ON` Came From):** Across the past `260` weeks (`$31.04`–`$134.92` range), `ON` sits at **`$71.80`** (`-46.8%` from its 5Y peak), trading above its `100W SMA` (`$64.10`, `+12.0%`). Heaviest multi-year volume (`POC`) traded near `$70.00`. Major multi-year zones: weekly `R1` ceiling `$73.76`–`$80.08` (`+7.1%`); weekly `S1` floor `$64.05`–`$68.78` (`-7.5%`); deeper `S2` floor `$50.57`–`$54.99` (`-26.5%`).
+- **Bottom Panel — 9-Month Daily (What `ON` Has Been Doing):** Over the past `190` trading days, `ON` is trading below `200D SMA` (`$82.70`, `-13.2%`) and above `50D SMA` (`$69.46`, `+3.4%`). It sits at **`22%`** of its 52-week span (lower half; `50%` midpoint at `$94.21`). Near-term shelves: overhead `R1` ceiling `$74.54`–`$79.29` (`+7.1%`); nearest `S1` floor `$64.79`–`$66.81` (`-8.4%`); deeper `S2` floor `$55.02`–`$57.48` (`-21.6%`, ~`13%` gap beneath `S1`). Volume read: 9M `POC` at `$71.93`; `1` daily `≥ 3×` climax spike(s) (latest `2026-06-26` at `3.7×` avg vol panic down-bar, followed by a lighter-volume retest on `2026-07-07`). Catalyst: **`ER: 52d`** (`2027-02-08`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

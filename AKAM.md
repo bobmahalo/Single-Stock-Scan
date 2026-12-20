@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`AKAM` · As-Of `2026-12-18`)
+
+![AKAM 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/AKAM.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on AKAM's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `AKAM` Came From):** Across the past `260` weeks (`$67.51`–`$165.45` range), `AKAM` sits at **`$119.17`** (`-28.0%` from its 5Y peak), trading above its `100W SMA` (`$95.13`, `+25.3%`). Heaviest multi-year volume (`POC`) traded near `$90.25`. Major multi-year zones: weekly `R1` ceiling `$121.12`–`$129.52` (`+5.2%`); weekly `S1` floor `$106.32`–`$114.10` (`-7.5%`); deeper `S2` floor `$82.70`–`$90.56` (`-27.3%`).
+- **Bottom Panel — 9-Month Daily (What `AKAM` Has Been Doing):** Over the past `99` trading days, `AKAM` is trading above `50D SMA` (`$95.31`, `+25.0%`). It sits at **`47%`** of its 52-week span (lower half; `50%` midpoint at `$121.41`). Near-term shelves: overhead `R1` ceiling `$125.75`–`$129.75` (`+7.2%`); nearest `S1` floor `$100.77`–`$108.81` (`-12.1%`); deeper `S2` floor `$85.27`–`$87.98` (`-27.3%`, ~`15%` gap beneath `S1`). Volume read: 9M `POC` at `$109.79`; `2` daily `≥ 3×` climax spike(s) (latest `2026-11-10` at `3.9×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

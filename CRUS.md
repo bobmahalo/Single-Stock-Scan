@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`CRUS` · As-Of `2026-12-18`)
+
+![CRUS 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/CRUS.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on CRUS's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `CRUS` Came From):** Across the past `260` weeks (`$61.94`–`$180.42` range), `CRUS` sits at **`$110.72`** (`-38.6%` from its 5Y peak), trading below its `100W SMA` (`$122.00`, `-9.2%`). Heaviest multi-year volume (`POC`) traded near `$76.75`. Major multi-year zones: weekly `R1` ceiling `$113.14`–`$127.01` (`+8.4%`); weekly `S1` floor `$104.42`–`$108.25` (`-4.0%`); deeper `S2` floor `$79.63`–`$82.55` (`-26.8%`).
+- **Bottom Panel — 9-Month Daily (What `CRUS` Has Been Doing):** Over the past `190` trading days, `CRUS` is trading below `200D SMA` (`$134.94`, `-18.0%`) and below `50D SMA` (`$112.33`, `-1.4%`). It sits at **`11%`** of its 52-week span (lower half; `50%` midpoint at `$141.37`). Near-term shelves: overhead `R1` ceiling `$113.26`–`$115.71` (`+3.4%`); nearest `S1` floor `$102.32`–`$108.81` (`-4.7%`). Volume read: 9M `POC` at `$112.83`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: **`ER: 46d`** (`2027-02-02`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

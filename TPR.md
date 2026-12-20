@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`TPR` · As-Of `2026-12-18`)
+
+![TPR 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/TPR.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on TPR's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `TPR` Came From):** Across the past `260` weeks (`$25.99`–`$164.80` range), `TPR` sits at **`$121.13`** (`-26.5%` from its 5Y peak), trading above its `100W SMA` (`$114.82`, `+5.5%`). Heaviest multi-year volume (`POC`) traded near `$38.38`. Major multi-year zones: weekly `R1` ceiling `$136.04`–`$144.23` (`+15.7%`); weekly `S1` floor `$42.29`–`$43.85` (`-64.4%`); deeper `S2` floor `$35.13`–`$38.38` (`-69.7%`).
+- **Bottom Panel — 9-Month Daily (What `TPR` Has Been Doing):** Over the past `190` trading days, `TPR` is trading below `200D SMA` (`$134.36`, `-9.8%`) and below `50D SMA` (`$123.27`, `-1.7%`). It sits at **`22%`** of its 52-week span (lower half; `50%` midpoint at `$136.96`). Near-term shelves: overhead `R1` ceiling `$131.61`–`$134.64` (`+9.9%`); nearest `S1` floor `$109.12`–`$112.35` (`-8.6%`). Volume read: 9M `POC` at `$131.61`; `3` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `3.5×` avg vol heavy-volume up-bar). Catalyst: **`ER: 48d`** (`2027-02-04`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

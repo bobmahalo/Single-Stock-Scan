@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`SCHW` · As-Of `2026-12-18`)
+
+![SCHW 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/SCHW.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on SCHW's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `SCHW` Came From):** Across the past `260` weeks (`$45.00`–`$114.53` range), `SCHW` sits at **`$92.78`** (`-19.0%` from its 5Y peak), trading below its `100W SMA` (`$92.82`, `-0.0%`). Heaviest multi-year volume (`POC`) traded near `$93.42`. Major multi-year zones: weekly `R1` ceiling `$96.22`–`$100.76` (`+6.2%`); weekly `S1` floor `$81.01`–`$90.50` (`-7.6%`); deeper `S2` floor `$71.31`–`$76.14` (`-20.5%`).
+- **Bottom Panel — 9-Month Daily (What `SCHW` Has Been Doing):** Over the past `99` trading days, `SCHW` is trading above `50D SMA` (`$92.01`, `+0.8%`). It sits at **`29%`** of its 52-week span (lower half; `50%` midpoint at `$99.25`). Near-term shelves: overhead `R1` ceiling `$94.39`–`$95.91` (`+2.5%`); nearest `S1` floor `$87.37`–`$90.27` (`-4.3%`). Volume read: 9M `POC` at `$92.07`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

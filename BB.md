@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`BB` · As-Of `2026-12-18`)
+
+![BB 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/BB.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on BB's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `BB` Came From):** Across the past `260` weeks (`$2.01`–`$13.62` range), `BB` sits at **`$12.72`** (`-6.6%` from its 5Y peak), trading above its `100W SMA` (`$5.66`, `+124.6%`). Heaviest multi-year volume (`POC`) traded near `$4.29`. Major multi-year zones: weekly `R1` ceiling `$13.35`–`$13.83` (`+6.8%`); weekly `S1` floor `$5.70`–`$5.90` (`-54.4%`); deeper `S2` floor `$4.65`–`$5.00` (`-62.0%`).
+- **Bottom Panel — 9-Month Daily (What `BB` Has Been Doing):** Over the past `99` trading days, `BB` is trading above `50D SMA` (`$9.34`, `+36.2%`). It sits at **`91%`** of its 52-week span (upper half; `50%` midpoint at `$8.37`). Near-term shelves: no overhead `R1` ceiling inside the 9M window; nearest `S1` floor `$8.49`–`$8.80` (`-32.0%`). Volume read: 9M `POC` at `$8.53`; `3` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `5.0×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

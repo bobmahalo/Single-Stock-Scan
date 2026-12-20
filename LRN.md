@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`LRN` · As-Of `2026-12-18`)
+
+![LRN 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/LRN.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on LRN's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `LRN` Came From):** Across the past `260` weeks (`$25.65`–`$171.17` range), `LRN` sits at **`$83.20`** (`-51.4%` from its 5Y peak), trading below its `100W SMA` (`$105.77`, `-21.3%`). Heaviest multi-year volume (`POC`) traded near `$38.64`. Major multi-year zones: weekly `R1` ceiling `$85.73`–`$92.45` (`+7.1%`); weekly `S1` floor `$73.01`–`$80.22` (`-7.9%`); deeper `S2` floor `$60.61`–`$66.71` (`-23.5%`).
+- **Bottom Panel — 9-Month Daily (What `LRN` Has Been Doing):** Over the past `190` trading days, `LRN` is trading below `200D SMA` (`$85.44`, `-2.6%`) and above `50D SMA` (`$79.45`, `+4.7%`). It sits at **`49%`** of its 52-week span (lower half; `50%` midpoint at `$83.55`). Near-term shelves: overhead `R1` ceiling `$84.15`–`$87.43` (`+3.1%`); nearest `S1` floor `$78.64`–`$81.96` (`-3.5%`). Volume read: 9M `POC` at `$79.50`; `6` daily `≥ 3×` climax spike(s) (latest `2026-12-16` at `3.1×` avg vol panic down-bar). Catalyst: **`ER: 39d`** (`2027-01-26`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

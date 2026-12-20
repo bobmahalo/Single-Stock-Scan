@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`OSUR` · As-Of `2026-12-18`)
+
+![OSUR 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/OSUR.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on OSUR's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `OSUR` Came From):** Across the past `260` weeks (`$2.08`–`$9.42` range), `OSUR` sits at **`$3.64`** (`-61.4%` from its 5Y peak), trading above its `100W SMA` (`$3.26`, `+11.8%`). Heaviest multi-year volume (`POC`) traded near `$3.00`. Major multi-year zones: weekly `R1` ceiling `$3.82`–`$4.22` (`+10.4%`); weekly `S1` floor `$3.28`–`$3.53` (`-6.5%`); deeper `S2` floor `$2.61`–`$2.70` (`-27.0%`).
+- **Bottom Panel — 9-Month Daily (What `OSUR` Has Been Doing):** Over the past `99` trading days, `OSUR` is trading above `50D SMA` (`$3.63`, `+0.1%`). It sits at **`58%`** of its 52-week span (upper half; `50%` midpoint at `$3.46`). Near-term shelves: overhead `R1` ceiling `$3.67`–`$3.93` (`+4.4%`); nearest `S1` floor `$3.13`–`$3.30` (`-11.6%`). Volume read: 9M `POC` at `$3.54`; `1` daily `≥ 3×` climax spike(s) (latest `2026-09-15` at `3.5×` avg vol heavy-volume up-bar). Catalyst: **`ER: 68d`** (`2027-02-24`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

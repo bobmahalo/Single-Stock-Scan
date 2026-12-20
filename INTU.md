@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`INTU` · As-Of `2026-12-18`)
+
+![INTU 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/INTU.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on INTU's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `INTU` Came From):** Across the past `260` weeks (`$252.84`–`$813.70` range), `INTU` sits at **`$277.76`** (`-65.9%` from its 5Y peak), trading below its `100W SMA` (`$513.41`, `-45.9%`). Heaviest multi-year volume (`POC`) traded near `$403.07`. Major multi-year zones: weekly `R1` ceiling `$423.99`–`$462.50` (`+59.6%`); weekly `S1` floor `$252.84`–`$262.32` (`-7.3%`).
+- **Bottom Panel — 9-Month Daily (What `INTU` Has Been Doing):** Over the past `190` trading days, `INTU` is trading below `200D SMA` (`$334.77`, `-17.0%`) and below `50D SMA` (`$309.80`, `-10.3%`). It sits at **`6%`** of its 52-week span (lower half; `50%` midpoint at `$466.05`). Near-term shelves: overhead `R1` ceiling `$290.71`–`$310.54` (`+8.2%`); nearest `S1` floor `$252.84`–`$264.56` (`-6.9%`). Volume read: 9M `POC` at `$273.24`; `4` daily `≥ 3×` climax spike(s) (latest `2026-11-20` at `3.5×` avg vol panic down-bar, followed by a lighter-volume retest on `2026-11-30`). Catalyst: **`ER: 69d`** (`2027-02-25`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`DECK` · As-Of `2026-12-18`)
+
+![DECK 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/DECK.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on DECK's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `DECK` Came From):** Across the past `260` weeks (`$35.49`–`$223.98` range), `DECK` sits at **`$75.70`** (`-66.2%` from its 5Y peak), trading below its `100W SMA` (`$104.88`, `-27.8%`). Heaviest multi-year volume (`POC`) traded near `$106.17`. Major multi-year zones: weekly `R1` ceiling `$81.76`–`$84.76` (`+10.0%`); weekly `S1` floor `$65.99`–`$70.73` (`-9.7%`); deeper `S2` floor `$53.37`–`$55.33` (`-28.2%`).
+- **Bottom Panel — 9-Month Daily (What `DECK` Has Been Doing):** Over the past `190` trading days, `DECK` is trading below `200D SMA` (`$94.26`, `-19.7%`) and below `50D SMA` (`$82.34`, `-8.1%`). It sits at **`8%`** of its 52-week span (lower half; `50%` midpoint at `$96.86`). Near-term shelves: overhead `R1` ceiling `$81.99`–`$83.72` (`+9.4%`); no established lower daily floor inside the 9M window. Volume read: 9M `POC` at `$79.24`; `2` daily `≥ 3×` climax spike(s) (latest `2026-11-30` at `5.7×` avg vol panic down-bar). Catalyst: **`ER: 41d`** (`2027-01-28`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

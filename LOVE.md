@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`LOVE` · As-Of `2026-12-18`)
+
+![LOVE 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/LOVE.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on LOVE's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `LOVE` Came From):** Across the past `260` weeks (`$5.41`–`$69.61` range), `LOVE` sits at **`$5.92`** (`-91.5%` from its 5Y peak), trading below its `100W SMA` (`$16.28`, `-63.6%`). Heaviest multi-year volume (`POC`) traded near `$24.90`. Major multi-year zones: weekly `R1` ceiling `$16.04`–`$16.62` (`+175.8%`).
+- **Bottom Panel — 9-Month Daily (What `LOVE` Has Been Doing):** Over the past `99` trading days, `LOVE` is trading below `50D SMA` (`$13.35`, `-55.7%`). It sits at **`4%`** of its 52-week span (lower half; `50%` midpoint at `$12.33`). Near-term shelves: overhead `R1` ceiling `$14.49`–`$15.05` (`+149.5%`); no established lower daily floor inside the 9M window. Volume read: 9M `POC` at `$6.21`; `5` daily `≥ 3×` climax spike(s) (latest `2026-12-11` at `7.4×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

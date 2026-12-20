@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`ZDGE` · As-Of `2026-12-18`)
+
+![ZDGE 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/ZDGE.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on ZDGE's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `ZDGE` Came From):** Across the past `260` weeks (`$1.62`–`$9.94` range), `ZDGE` sits at **`$3.01`** (`-69.7%` from its 5Y peak), trading above its `100W SMA` (`$2.96`, `+1.8%`). Heaviest multi-year volume (`POC`) traded near `$2.96`. Major multi-year zones: weekly `R1` ceiling `$3.08`–`$3.30` (`+6.0%`); weekly `S1` floor `$2.83`–`$2.94` (`-4.2%`); deeper `S2` floor `$2.43`–`$2.60` (`-16.4%`).
+- **Bottom Panel — 9-Month Daily (What `ZDGE` Has Been Doing):** Over the past `99` trading days, `ZDGE` is trading above `50D SMA` (`$2.57`, `+17.2%`). It sits at **`46%`** of its 52-week span (lower half; `50%` midpoint at `$3.10`). Near-term shelves: overhead `R1` ceiling `$3.07`–`$3.17` (`+3.7%`); nearest `S1` floor `$2.69`–`$2.91` (`-6.9%`); deeper `S2` floor `$2.45`–`$2.52` (`-17.4%`, ~`10%` gap beneath `S1`). Volume read: 9M `POC` at `$2.93`; `6` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `58.9×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

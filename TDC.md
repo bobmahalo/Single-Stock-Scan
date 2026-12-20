@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`TDC` · As-Of `2026-12-18`)
+
+![TDC 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/TDC.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on TDC's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `TDC` Came From):** Across the past `260` weeks (`$18.43`–`$57.73` range), `TDC` sits at **`$33.07`** (`-42.7%` from its 5Y peak), trading above its `100W SMA` (`$27.15`, `+21.8%`). Heaviest multi-year volume (`POC`) traded near `$31.76`. Major multi-year zones: weekly `R1` ceiling `$33.69`–`$37.52` (`+7.7%`); weekly `S1` floor `$31.06`–`$32.42` (`-4.0%`); deeper `S2` floor `$23.86`–`$25.75` (`-25.0%`).
+- **Bottom Panel — 9-Month Daily (What `TDC` Has Been Doing):** Over the past `103` trading days, `TDC` is trading below `50D SMA` (`$33.78`, `-2.1%`). It sits at **`51%`** of its 52-week span (upper half; `50%` midpoint at `$32.82`). Near-term shelves: overhead `R1` ceiling `$34.50`–`$35.34` (`+5.6%`); nearest `S1` floor `$30.86`–`$31.60` (`-5.6%`); deeper `S2` floor `$25.54`–`$27.33` (`-20.1%`, ~`15%` gap beneath `S1`). Volume read: 9M `POC` at `$29.28`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

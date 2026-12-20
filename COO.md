@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`COO` · As-Of `2026-12-11`)
+
+![COO 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/COO.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on COO's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-11`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `COO` Came From):** Across the past `260` weeks (`$51.01`–`$112.38` range), `COO` sits at **`$60.74`** (`-46.0%` from its 5Y peak), trading below its `100W SMA` (`$73.02`, `-16.8%`). Heaviest multi-year volume (`POC`) traded near `$69.64`. Major multi-year zones: weekly `R1` ceiling `$70.74`–`$78.11` (`+22.5%`); weekly `S1` floor `$57.83`–`$59.95` (`-3.0%`); deeper `S2` floor `$51.01`–`$53.71` (`-13.8%`).
+- **Bottom Panel — 9-Month Daily (What `COO` Has Been Doing):** It sits at **`29%`** of its 52-week span (lower half; `50%` midpoint at `$68.03`). Near-term shelves: overhead `R1` ceiling `$62.20`–`$63.40` (`+3.4%`); nearest `S1` floor `$56.23`–`$57.31` (`-6.5%`). Volume read: 9M `POC` at `$55.98`; `1` daily `≥ 3×` climax spike(s) (latest `2026-11-30` at `4.8×` avg vol panic down-bar, followed by a lighter-volume retest on `2026-12-07`). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

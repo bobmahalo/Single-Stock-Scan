@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`ULS` · As-Of `2026-12-18`)
+
+![ULS 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/ULS.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on ULS's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `ULS` Came From):** Across the past `141` weeks (`$33.15`–`$107.54` range), `ULS` sits at **`$80.22`** (`-25.4%` from its 5Y peak), trading above its `100W SMA` (`$75.04`, `+6.9%`). Heaviest multi-year volume (`POC`) traded near `$71.67`. Major multi-year zones: weekly `R1` ceiling `$82.79`–`$85.82` (`+5.1%`); weekly `S1` floor `$74.68`–`$77.42` (`-5.2%`); deeper `S2` floor `$46.79`–`$51.75` (`-38.6%`).
+- **Bottom Panel — 9-Month Daily (What `ULS` Has Been Doing):** Over the past `99` trading days, `ULS` is trading above `50D SMA` (`$77.07`, `+4.1%`). It sits at **`38%`** of its 52-week span (lower half; `50%` midpoint at `$85.36`). Near-term shelves: overhead `R1` ceiling `$82.29`–`$84.38` (`+3.9%`); nearest `S1` floor `$76.45`–`$77.90` (`-3.8%`); deeper `S2` floor `$65.47`–`$66.71` (`-17.6%`, ~`14%` gap beneath `S1`). Volume read: 9M `POC` at `$77.76`; `2` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `3.3×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

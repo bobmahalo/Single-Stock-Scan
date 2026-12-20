@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`DXC` · As-Of `2026-12-18`)
+
+![DXC 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/DXC.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on DXC's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `DXC` Came From):** Across the past `260` weeks (`$7.90`–`$39.65` range), `DXC` sits at **`$14.84`** (`-62.6%` from its 5Y peak), trading above its `100W SMA` (`$13.72`, `+8.1%`). Heaviest multi-year volume (`POC`) traded near `$20.94`. Major multi-year zones: weekly `R1` ceiling `$19.68`–`$22.15` (`+40.9%`); weekly `S1` floor `$13.17`–`$14.13` (`-8.0%`); deeper `S2` floor `$10.06`–`$10.43` (`-31.0%`).
+- **Bottom Panel — 9-Month Daily (What `DXC` Has Been Doing):** Over the past `99` trading days, `DXC` is trading above `50D SMA` (`$14.64`, `+1.3%`). It sits at **`82%`** of its 52-week span (upper half; `50%` midpoint at `$12.14`). Near-term shelves: overhead `R1` ceiling `$15.53`–`$16.45` (`+7.7%`); nearest `S1` floor `$14.30`–`$14.70` (`-2.3%`); deeper `S2` floor `$10.12`–`$10.97` (`-28.9%`, ~`27%` gap beneath `S1`). Volume read: 9M `POC` at `$10.97`; `2` daily `≥ 3×` climax spike(s) (latest `2026-10-19` at `4.3×` avg vol heavy-volume up-bar). Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

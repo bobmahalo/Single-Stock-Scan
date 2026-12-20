@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`VISN` · As-Of `2026-12-11`)
+
+![VISN 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/VISN.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on VISN's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-11`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `VISN` Came From):** Across the past `260` weeks (`$0.86`–`$20.55` range), `VISN` sits at **`$4.01`** (`-80.5%` from its 5Y peak), trading below its `100W SMA` (`$11.12`, `-63.9%`). Heaviest multi-year volume (`POC`) traded near `$4.73`. Major multi-year zones: weekly `R1` ceiling `$4.99`–`$5.17` (`+26.7%`); weekly `S1` floor `$3.70`–`$3.83` (`-6.1%`); deeper `S2` floor `$2.94`–`$3.04` (`-25.4%`).
+- **Bottom Panel — 9-Month Daily (What `VISN` Has Been Doing):** Over the past `68` trading days, `VISN` is trading below `50D SMA` (`$4.67`, `-14.1%`). It sits at **`2%`** of its 52-week span (lower half; `50%` midpoint at `$11.86`). Near-term shelves: overhead `R1` ceiling `$4.28`–`$4.50` (`+9.5%`); nearest `S1` floor `$3.71`–`$3.82` (`-6.1%`). Volume read: 9M `POC` at `$4.05`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: `ER: N/A`.
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

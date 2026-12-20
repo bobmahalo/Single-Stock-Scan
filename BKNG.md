@@ -41,6 +41,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`BKNG` · As-Of `2026-12-18`)
+
+![BKNG 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/BKNG.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on BKNG's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `BKNG` Came From):** Across the past `260` weeks (`$64.67`–`$233.58` range), `BKNG` sits at **`$153.22`** (`-34.4%` from its 5Y peak), trading below its `100W SMA` (`$190.84`, `-19.7%`). Heaviest multi-year volume (`POC`) traded near `$79.75`. Major multi-year zones: weekly `R1` ceiling `$156.72`–`$166.76` (`+5.6%`); weekly `S1` floor `$147.67`–`$151.99` (`-2.2%`); deeper `S2` floor `$97.83`–`$101.42` (`-35.0%`).
+- **Bottom Panel — 9-Month Daily (What `BKNG` Has Been Doing):** Over the past `190` trading days, `BKNG` is trading below `200D SMA` (`$171.95`, `-10.9%`) and below `50D SMA` (`$154.77`, `-1.0%`). It sits at **`13%`** of its 52-week span (lower half; `50%` midpoint at `$182.15`). Near-term shelves: overhead `R1` ceiling `$157.15`–`$160.69` (`+3.7%`); nearest `S1` floor `$143.42`–`$150.14` (`-4.2%`). Volume read: 9M `POC` at `$167.67`; no `≥ 3×` daily volume climaxes in the 9M window. Catalyst: **`ER: 68d`** (`2027-02-24`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

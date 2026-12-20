@@ -39,6 +39,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`SBH` · As-Of `2026-12-18`)
+
+![SBH 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/SBH.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on SBH's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `SBH` Came From):** Across the past `260` weeks (`$7.21`–`$21.06` range), `SBH` sits at **`$17.20`** (`-18.3%` from its 5Y peak), trading above its `100W SMA` (`$13.55`, `+26.9%`). Heaviest multi-year volume (`POC`) traded near `$12.40`. Major multi-year zones: weekly `R1` ceiling `$17.89`–`$19.08` (`+7.5%`); weekly `S1` floor `$15.39`–`$16.12` (`-8.4%`); deeper `S2` floor `$13.53`–`$14.25` (`-19.2%`).
+- **Bottom Panel — 9-Month Daily (What `SBH` Has Been Doing):** Over the past `99` trading days, `SBH` is trading below `50D SMA` (`$17.79`, `-3.3%`). It sits at **`59%`** of its 52-week span (upper half; `50%` midpoint at `$16.30`). Near-term shelves: overhead `R1` ceiling `$17.69`–`$18.78` (`+6.0%`); nearest `S1` floor `$15.39`–`$16.35` (`-7.7%`). Volume read: 9M `POC` at `$16.59`; `1` daily `≥ 3×` climax spike(s) (latest `2026-12-18` at `3.3×` avg vol heavy-volume up-bar). Catalyst: **`ER: 52d`** (`2027-02-08`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |

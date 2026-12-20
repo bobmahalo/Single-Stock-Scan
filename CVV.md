@@ -40,6 +40,35 @@
 
 </details>
 
+---
+
+<!-- SSR_CHART_START -->
+### 📈 Structural Price & Volume Context (`CVV` · As-Of `2026-12-18`)
+
+![CVV 5-Year Weekly and 9-Month Daily Structural Chart](assets/charts/CVV.png)
+
+<details markdown="1">
+<summary>🔍 <b>What You're Looking At on CVV's Chart (+ Plain-English Visual Guide)</b></summary>
+
+> **Secondary Visual Readout (No Trade Verdict):** Dynamically generated from `As-Traded` price & volume strictly as of `2026-12-18`—designed to describe each panel plainly alongside the fundamental analysis below.
+
+- **Top Panel — 5-Year Weekly (Where `CVV` Came From):** Across the past `260` weeks (`$2.46`–`$15.82` range), `CVV` sits at **`$4.86`** (`-69.3%` from its 5Y peak), trading above its `100W SMA` (`$4.28`, `+13.7%`). Heaviest multi-year volume (`POC`) traded near `$4.13`. Major multi-year zones: weekly `R1` ceiling `$5.12`–`$5.31` (`+7.2%`); weekly `S1` floor `$4.26`–`$4.54` (`-9.5%`); deeper `S2` floor `$3.68`–`$3.93` (`-21.7%`).
+- **Bottom Panel — 9-Month Daily (What `CVV` Has Been Doing):** Over the past `99` trading days, `CVV` is trading above `50D SMA` (`$4.21`, `+15.3%`). It sits at **`31%`** of its 52-week span (lower half; `50%` midpoint at `$6.03`). Near-term shelves: overhead `R1` ceiling `$4.90`–`$5.08` (`+2.7%`); nearest `S1` floor `$4.38`–`$4.54` (`-8.2%`); deeper `S2` floor `$3.53`–`$3.65` (`-26.1%`, ~`18%` gap beneath `S1`). Volume read: 9M `POC` at `$4.50`; `3` daily `≥ 3×` climax spike(s) (latest `2026-12-07` at `3.2×` avg vol heavy-volume up-bar). Catalyst: **`ER: 102d`** (`2027-03-30`).
+
+| Visual Layer | Quick Plain-English Key |
+| :--- | :--- |
+| **Blue Line (`100W` / `200D` SMA)** | Long-term institutional trend & cycle cost basis (amber = `50D`, dashed gray = `20D`). |
+| **Dotted `52W 50%` Line** | Mechanical midpoint of the trailing 52-week range (lower half vs. upper half). |
+| **Right-Edge Gray Bars (`Vol-by-Price`)** | Total shares traded at each price tier (darkest bar = **POC**). Thick bars = shelves; thin gaps = air pockets. |
+| **Pale `R1` Ceiling & `S1`/`S2` Floor Bands** | Multi-touch + volume-backed *zones* (capped at 1 ceiling and max 2 floors; `S2` appears only across a real gap below `S1`). |
+| **Volume Markers (`▲` & `◆`)** | `▲` = `≥ 3×` avg volume climax bar; `◆` = lighter-volume retest holding near a prior panic low. |
+| **`ER: XXd` Header Badge** | Confirmed days to next earnings (`⚠️` amber inside `≤ 14d` overnight gap-risk window). |
+
+</details>
+<!-- SSR_CHART_END -->
+
+---
+
 ### 📊 3-PILLAR CONVERGENCE RADAR & FACTOR SCORECARD
 
 | Convergence Pillar | Factor Score & Visual Meter | Key Forensic Metrics | Strict Value Threshold |
