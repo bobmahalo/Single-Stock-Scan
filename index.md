@@ -7,7 +7,7 @@ Welcome to the central hub for all deep-dive stock scans.
 
 > **Disclaimer:** *These reports are for educational and informational purposes only and do not constitute financial advice. The author is not a licensed financial advisor. All investments carry risk, and you should conduct your own due diligence before making any financial decisions.*
 
-### 🟢 Current Morning Briefing Roster (23 Active Screened Cards):
+### 🟢 Current Morning Briefing Roster (25 Active Screened Cards):
 - [ADBE Report](ADBE.html) — *Lane A*
 - [BKNG Report](BKNG.html) — *Lane B*
 - [CMI Report](CMI.html) — *Lane B*
@@ -19,12 +19,14 @@ Welcome to the central hub for all deep-dive stock scans.
 - [EGAN Report](EGAN.html) — *Lane A*
 - [FIX Report](FIX.html) — *Lane B*
 - [INTU Report](INTU.html) — *Lane A*
+- [LEA Report](LEA.html) — *Lane A*
 - [LII Report](LII.html) — *Lane B*
 - [LRN Report](LRN.html) — *Lane A*
 - [M Report](M.html) — *Lane A*
 - [NXT Report](NXT.html) — *Lane B*
 - [ON Report](ON.html) — *Lane B*
 - [PYPL Report](PYPL.html) — *Lane A*
+- [RAVE Report](RAVE.html) — *Lane A*
 - [SIG Report](SIG.html) — *Lane A*
 - [STRT Report](STRT.html) — *Lane A*
 - [TPR Report](TPR.html) — *Lane B*
@@ -35,7 +37,7 @@ Welcome to the central hub for all deep-dive stock scans.
 ---
 
 <details markdown="1">
-<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (63 Cards — Click to Expand)</b></summary>
+<summary>🗄️ <b>Archived &amp; Off-Briefing Cards — Former Briefing, Quarantined &amp; Manual Scans (62 Cards — Click to Expand)</b></summary>
 
 > **Lifecycle Policy:** Any ticker no longer appearing on the current Daily Morning Briefing (along with quarantined passes and ad-hoc manual scans) is automatically tucked into this archive drawer. Every card remains permanently live and clickable at its direct URL, and automatically returns to the top Active view if it re-qualifies on a future Morning Briefing.
 
@@ -72,7 +74,6 @@ Welcome to the central hub for all deep-dive stock scans.
 - [KROS Report](KROS.html) — *Quarantined Pass | 2026-12-15*
 - [KULR Report](KULR.html) — *Quarantined Pass | 2026-11-22*
 - [LAB Report](LAB.html) — *Quarantined Pass | 2026-12-09*
-- [LEA Report](LEA.html) — *Off Current Briefing | 2026-12-04*
 - [LOVE Report](LOVE.html) — *Closed Lifecycle: STOPPED_OUT | 2026-12-04*
 - [MMS Report](MMS.html) — *Off Current Briefing | 2026-11-22*
 - [MPC Report](MPC.html) — *Off Current Briefing | 2026-12-04*
